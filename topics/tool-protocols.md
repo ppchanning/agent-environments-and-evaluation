@@ -158,3 +158,5 @@
 - [Spec2Repo: Benchmarking Repository Construction against Behavioral Specifications](https://openenvision.org/Spec2Repo/) · [阅读笔记](../digests/agent-environments/2026/2026-11-28.md)
 - [LLM Agent Meets World Model: A Survey](https://www.preprints.org/manuscript/202611.2760) · [阅读笔记](../digests/agent-environments/2026/2026-11-28.md)
 - [Trajectory2Gym: Decision-Grounded Compositional Interaction Synthesis for Tool-Use Agents](https://arxiv.org/abs/2610.33568) · [阅读笔记](../digests/agent-environments/2026/2026-11-28.md)
+- [ClawsBench: Evaluating Capability and Safety of LLM Productivity Agents in Simulated Workspaces](https://arxiv.org/abs/2604.05172) · [阅读笔记](../digests/agent-environments/2026/2026-11-29.md)
+- [GhostAPI-V: Evaluating Audited Diagnostics for Internal API Migration Repair](https://arxiv.org/abs/2611.33396) · [阅读笔记](../digests/agent-environments/2026/2026-11-29.md)
