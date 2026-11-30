@@ -219,3 +219,7 @@
 - [GhostAPI-V: Evaluating Audited Diagnostics for Internal API Migration Repair](https://arxiv.org/abs/2611.33396) · [阅读笔记](../digests/agent-environments/2026/2026-11-29.md)
 - [ComputeWise: Measuring and Fixing GPU Waste by AI Research Agents](https://arxiv.org/abs/2611.31027) · [阅读笔记](../digests/agent-environments/2026/2026-11-29.md)
 - [AppSci-Bench: Can LLMs Build AI Agents and Make Them Better?](https://arxiv.org/abs/2611.25360) · [阅读笔记](../digests/agent-environments/2026/2026-11-29.md)
+- [SecondChance: Benchmarking Reliable Error Recovery in AI Agents](https://arxiv.org/abs/2611.31586) · [阅读笔记](../digests/agent-environments/2026/2026-11-30.md)
+- [RECEIPT: Measuring and Repairing the Return Assumption of LLM Agents in Web Service Operations](https://arxiv.org/abs/2611.01930) · [阅读笔记](../digests/agent-environments/2026/2026-11-30.md)
+- [ChiProgramBench: Can LLM Agents Rebuild Efficient Circuits from Pin-Level Experiments?](https://arxiv.org/abs/2611.31082) · [阅读笔记](../digests/agent-environments/2026/2026-11-30.md)
+- [OpenRouter tool-bench](https://github.com/OpenRouterTeam/tool-bench) · [阅读笔记](../digests/agent-environments/2026/2026-11-30.md)

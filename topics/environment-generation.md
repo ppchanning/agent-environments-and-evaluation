@@ -144,3 +144,6 @@
 - [ClawsBench: Evaluating Capability and Safety of LLM Productivity Agents in Simulated Workspaces](https://arxiv.org/abs/2604.05172) · [阅读笔记](../digests/agent-environments/2026/2026-11-29.md)
 - [ComputeWise: Measuring and Fixing GPU Waste by AI Research Agents](https://arxiv.org/abs/2611.31027) · [阅读笔记](../digests/agent-environments/2026/2026-11-29.md)
 - [AppSci-Bench: Can LLMs Build AI Agents and Make Them Better?](https://arxiv.org/abs/2611.25360) · [阅读笔记](../digests/agent-environments/2026/2026-11-29.md)
+- [SecondChance: Benchmarking Reliable Error Recovery in AI Agents](https://arxiv.org/abs/2611.31586) · [阅读笔记](../digests/agent-environments/2026/2026-11-30.md)
+- [ChiProgramBench: Can LLM Agents Rebuild Efficient Circuits from Pin-Level Experiments?](https://arxiv.org/abs/2611.31082) · [阅读笔记](../digests/agent-environments/2026/2026-11-30.md)
+- [OpenRouter tool-bench](https://github.com/OpenRouterTeam/tool-bench) · [阅读笔记](../digests/agent-environments/2026/2026-11-30.md)

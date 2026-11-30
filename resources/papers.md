@@ -226,3 +226,7 @@
 | [GhostAPI-V: Evaluating Audited Diagnostics for Internal API Migration Repair](https://arxiv.org/abs/2611.33396) | Jingtao Zhang; Zeming Liu; Haorui Gao | 2026-11-24 | arxiv_preprint |
 | [ComputeWise: Measuring and Fixing GPU Waste by AI Research Agents](https://arxiv.org/abs/2611.31027) | Egor Pakhomov; Nina Pakhomova; Anurag Koul; Shafiq Joty; Erik Nijkamp | 2026-11-23 | arxiv_preprint |
 | [AppSci-Bench: Can LLMs Build AI Agents and Make Them Better?](https://arxiv.org/abs/2611.25360) | Sanjari Srivastava; Manpreet Kaur; Cheng Chang; Sofía Ramós Anton; Oumaima Essamadi; Rishu Garg; Alejandro Lavale Jiménez; Marcos Caballero Yus; Mercedes García Martínez; Peng Qi | 2026-11-19 | arxiv_preprint |
+| [SecondChance: Benchmarking Reliable Error Recovery in AI Agents](https://arxiv.org/abs/2611.31586) | Atahan Dokme; Adar Avsian; Larry Heck | 2026-11-24 | arxiv_preprint |
+| [RECEIPT: Measuring and Repairing the Return Assumption of LLM Agents in Web Service Operations](https://arxiv.org/abs/2611.01930) | Boyang Yang; Ziyao Yang; Yu Zhang; Duo Chai; Xiaoming Chen; Haoye Tian | 2026-11-01 | arxiv_preprint |
+| [ChiProgramBench: Can LLM Agents Rebuild Efficient Circuits from Pin-Level Experiments?](https://arxiv.org/abs/2611.31082) | Tianrun Gou; Qingyao Yang; Wendong Xu; Liang Chen; Kuan Li; Ngai Wong | 2026-11-24 | arxiv_preprint |
+| [OpenRouter tool-bench](https://github.com/OpenRouterTeam/tool-bench) | OpenRouter | — | official_technical_benchmark |
