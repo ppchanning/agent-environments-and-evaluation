@@ -3292,17 +3292,26 @@
     "limitations": "作者报告未独立复现；证据条件和限制见当期笔记。"
   },
   {
-    "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
-    "url": "https://soheeyang.github.io/publication/yang2026multiverse/",
-    "verification": "author original abstract only; full text unavailable",
     "id": "url:https://soheeyang.github.io/publication/yang2026multiverse/",
+    "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+    "url": "https://arxiv.org/abs/2611.37957",
+    "authors": "Yang, Sohee; Gun, Selcuk; Kassner, Nora; Mosquera-Gómez, Rafael; Chang, Minsuk; Jun, Yennie; Shangguan, Yuan; Liu, Julie; Shtacher, Idan Heimlich; Bevilacqua, Michele; Song, Yang; Rao, Abhijit; Lee, Sun Jae; Zhu, Eric; Li, Chenmei; Jain, Palak; Gupta, Abhirut; Zhu, Jifan; Narayan, Shashi; Lee, Stephan; Kolhar, Prateek; Rayasam, Anirudha; Li, Xiaowei; Bollacker, Kurt; Mattson, Peter; Geva, Mor; Bartolo, Max; Riedel, Sebastian",
+    "arxiv": "2611.37957",
     "first_published": "2026-09（作者页仅给月份）",
-    "type": "author_abstract",
+    "type": "arxiv_preprint",
+    "verified_version": "v1",
+    "verified_at": "2026-12-01",
+    "evidence": "MultiVerse 为 35 种服务、809 个工具构建确定性的数据库状态与任务检查器。396 道验证题产生 71,280 次评分尝试；同模型同题更换执行框架后，24.7% 的配对结果不同，同框架重跑也有 21.7%。",
+    "limitations": "服务在受控环境运行，88% 指论文附录所列实现与共享工具语句覆盖率。部分服务副作用、权限与限流行为不在仿真范围内。历史晨读仅有作者摘要，本期补入公开预印本。",
+    "read_first": "§4.4、§5、附录 D.1 表 3 与附录 E。",
     "appearances": [
-      "digests/agent-environments/2026/2026-11-09.md"
+      "digests/agent-environments/2026/2026-11-09.md",
+      "digests/agent-environments/2026/2026-12-01.md"
     ],
     "provenance": "ai-assisted-literature-notes",
-    "limitations": "作者报告未独立复现；证据条件和限制见当期笔记。"
+    "doi": "10.48550/arxiv.2611.37957",
+    "secondary_original_url": "https://soheeyang.github.io/publication/yang2026multiverse/",
+    "verification": "arXiv v1 submitted 2026-11-27; historical appearance used the author abstract only"
   },
   {
     "title": "GlobeBench: Evaluating Text-Based World Model Capabilities for Scalable Environment Simulations",
@@ -4622,5 +4631,81 @@
     ],
     "provenance": "ai-assisted-literature-notes",
     "verified_version": "58e695b724ce550102c048b2470ea12cca6829ac"
+  },
+  {
+    "id": "arxiv:2611.36974",
+    "title": "Lightweight Tool Probing: Showing LLM Agents What Their Tools Return",
+    "url": "https://arxiv.org/abs/2611.36974",
+    "authors": "Mao, Yuchen; Wen, Zhihao; Zhao, Yiwen; Dong, Sijie; Shi, Yuanyuan; Wang, Yimin; Wang, Pan; Wang, Hang; Lin, Yitong; Hu, Yihao; Yang, Jiang-Ming; Wu, Wei",
+    "arxiv": "2611.36974",
+    "first_published": "2026-11-30",
+    "type": "arxiv_preprint",
+    "verified_version": "v1",
+    "verified_at": "2026-12-01",
+    "evidence": "研究先在隔离工具环境收集示例，再固定示例库供正式任务检索。在 BFCL 的 800 道多轮题中，DeepSeek-V4-Flash 从答对 334 道升至 398 道；纳入准备开销后总 token 为基线的 1.092 倍。",
+    "limitations": "检索样本仅包含正常的非空 JSON 返回。任务分数无法说明仿真端对错误、运行时标识和后续状态的保真程度。",
+    "read_first": "§4–5、表 2 与附录。",
+    "appearances": [
+      "digests/agent-environments/2026/2026-12-01.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "doi": "10.48550/arxiv.2611.36974"
+  },
+  {
+    "id": "arxiv:2611.36386",
+    "title": "OASIS: Static and Dynamic OpenAPI Specification Inference",
+    "url": "https://arxiv.org/abs/2611.36386",
+    "authors": "Mazhar, Hamza Bin; Wang, Yuqing; Nyyssölä, Jesse; Mäntylä, Mika V.",
+    "arxiv": "2611.36386",
+    "first_published": "2026-11-30",
+    "type": "arxiv_preprint",
+    "verified_version": "v1",
+    "verified_at": "2026-12-01",
+    "evidence": "OASIS 用源码起草 OpenAPI 文档，再在可运行软件上核对文档声明。30 个开源服务、三轮实验中，文档覆盖实际观测返回顶层字段的比例由 73.8% 升至 98.0%。",
+    "limitations": "终稿断言精度 96.7% 仅覆盖评分器可判断的断言，占终稿断言 58.5%。观测范围受测试请求与账号权限影响，交付物是接口文档。",
+    "read_first": "§IV-B、表 II–IV。",
+    "appearances": [
+      "digests/agent-environments/2026/2026-12-01.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "doi": "10.48550/arxiv.2611.36386"
+  },
+  {
+    "id": "arxiv:2611.31839",
+    "title": "Spec-Test Coverage Gap: Detecting Overspecified Tests in SWE-Bench-Style Benchmarks",
+    "url": "https://arxiv.org/abs/2611.31839",
+    "authors": "Aggarwal, Avi; Hu, Yiran",
+    "arxiv": "2611.31839",
+    "first_published": "2026-11-25",
+    "type": "arxiv_preprint",
+    "verified_version": "v1",
+    "verified_at": "2026-12-01",
+    "evidence": "研究检查 SWE-bench 风格的评分测试是否把某一种实现写成必需条件。在 206 道留出的标注题中，组合筛查识别 100/112 道已知过严题，并误报 4/94 道合适题。",
+    "limitations": "在标记题的候选补丁中，放宽后 1,331/2,186 个改判为通过；对照组也有 120/417 个通过。改判率不能直接衡量补丁正确性。该方法可用于检查仿真评分器是否过度约束偶然表示。",
+    "read_first": "表 1、§4、表 4、表 7 与 §6。",
+    "appearances": [
+      "digests/agent-environments/2026/2026-12-01.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "doi": "10.48550/arxiv.2611.31839"
+  },
+  {
+    "id": "arxiv:2611.28341",
+    "title": "When Tools Fail, Agents Fabricate: Silent Failure and Verification-First Oversight in Tool-Using LLM Agents",
+    "url": "https://arxiv.org/abs/2611.28341",
+    "authors": "Kaynar, Gün; Yan, Boshen; Kingsford, Carl",
+    "arxiv": "2611.28341",
+    "first_published": "2026-11-24",
+    "type": "arxiv_preprint",
+    "verified_version": "v1",
+    "verified_at": "2026-12-01",
+    "evidence": "RetryRealistic 在接有本地文件系统、SQLite 和 HTTP 服务的受控任务中设置故障。在 27 道适用任务、四个模型与三种种子的配对对照中，部分返回与显式拒绝分别导致 35.2% 和 16.0% 的错误或无根据断言。",
+    "limitations": "部分返回发生于受控故障设置。监控可以核对模型看到的行，通常缺少独立证据判断哪些行本应返回。",
+    "read_first": "§3–6，尤其 §6.4、表 6–7。",
+    "appearances": [
+      "digests/agent-environments/2026/2026-12-01.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "doi": "10.48550/arxiv.2611.28341"
   }
 ]

@@ -6,6 +6,8 @@
 
 Earlier entries follow material dates, backfilled at the repository launch on **2026-10-10**. These dates describe existing material, rather than earlier GitHub publication. Counts refer to unique entries linked to each issue in the structured catalogs, not first-time additions. Older digests without catalog entries are counted as issues only. Missing dates have no invented activity.
 
+- **2026-12-01** — Added [4 papers](digests/agent-environments/2026/2026-12-01.md) and revised [1 MultiVerse entry](digests/agent-environments/2026/2026-12-01.md). Service simulation coverage and silent tool failure.
+
 - **2026-11-30** — Added [4 research resources](digests/agent-environments/2026/2026-11-30.md) and revised [1 ThinkingBox entry](digests/agent-environments/2026/2026-11-30.md). Error recovery and repeatable terminal-state checks.
 
 - **2026-11-29** — Added [5 research resources](digests/agent-environments/2026/2026-11-29.md). 0 revisions and 0 backfilled issues. Workspace fidelity and GPU replay against real execution.
@@ -14,7 +16,7 @@ Earlier entries follow material dates, backfilled at the repository launch on **
 
 - **2026-11-27** — Added [2 papers](digests/agent-environments/2026/2026-11-27.md). 0 revisions and 0 backfilled issues. Program reconstruction budgets and the cost of branching from live state.
 
-- **2026-11-25** — Added [1 paper](digests/agent-environments/2026/2026-11-25.md); 0 revisions or backfilled issues. Hidden-rule discovery with counterexample feedback.
+- **2026-11-25** — Added [1 paper](digests/agent-environments/2026/2026-11-25.md); 0 revisions and 0 backfilled issues. Hidden-rule discovery with counterexample feedback.
 
 - **2026-11-24** — Added [2 papers](digests/agent-environments/2026/2026-11-24.md); 0 revisions or backfilled issues. Adaptive replay and deployment screening evidence.
 
@@ -35,7 +37,7 @@ Earlier entries follow material dates, backfilled at the repository launch on **
 
 ## 2026-11-26
 
-- **2026-11-26** — Added [2 research resources](digests/agent-environments/2026/2026-11-26.md); 0 revisions or backfilled issues. Measurement feedback, interfaces and simulation evidence.
+- **2026-11-26** — Added [2 research resources](digests/agent-environments/2026/2026-11-26.md); 0 revisions and 0 backfilled issues. Measurement feedback, interfaces and simulation evidence.
 
 ## 2026-11-21
 

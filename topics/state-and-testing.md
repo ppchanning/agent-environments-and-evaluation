@@ -223,3 +223,8 @@
 - [RECEIPT: Measuring and Repairing the Return Assumption of LLM Agents in Web Service Operations](https://arxiv.org/abs/2611.01930) · [阅读笔记](../digests/agent-environments/2026/2026-11-30.md)
 - [ChiProgramBench: Can LLM Agents Rebuild Efficient Circuits from Pin-Level Experiments?](https://arxiv.org/abs/2611.31082) · [阅读笔记](../digests/agent-environments/2026/2026-11-30.md)
 - [OpenRouter tool-bench](https://github.com/OpenRouterTeam/tool-bench) · [阅读笔记](../digests/agent-environments/2026/2026-11-30.md)
+- [Lightweight Tool Probing: Showing LLM Agents What Their Tools Return](https://arxiv.org/abs/2611.36974) · [阅读笔记](../digests/agent-environments/2026/2026-12-01.md)
+- [OASIS: Static and Dynamic OpenAPI Specification Inference](https://arxiv.org/abs/2611.36386) · [阅读笔记](../digests/agent-environments/2026/2026-12-01.md)
+- [MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses](https://arxiv.org/abs/2611.37957) · [阅读笔记](../digests/agent-environments/2026/2026-12-01.md)
+- [Spec-Test Coverage Gap: Detecting Overspecified Tests in SWE-Bench-Style Benchmarks](https://arxiv.org/abs/2611.31839) · [阅读笔记](../digests/agent-environments/2026/2026-12-01.md)
+- [When Tools Fail, Agents Fabricate: Silent Failure and Verification-First Oversight in Tool-Using LLM Agents](https://arxiv.org/abs/2611.28341) · [阅读笔记](../digests/agent-environments/2026/2026-12-01.md)

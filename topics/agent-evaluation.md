@@ -154,7 +154,7 @@
 - [UserProxyBench: Evaluating LLM User Simulators for Agent Benchmarks and Training](https://arxiv.org/abs/2609.38043) — [阅读说明](../digests/agent-environments/2026/2026-11-09.md)
 - [Tycho: Active Abstraction with Programmatic World Models for ARC-AGI-3](https://arxiv.org/abs/2607.28287) — [阅读说明](../digests/agent-environments/2026/2026-11-09.md)
 - [Video2World: Benchmarking Coding Agents for Interactive World Modeling from Embodied Videos](https://arxiv.org/abs/2610.04432) — [阅读说明](../digests/agent-environments/2026/2026-11-09.md)
-- [MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses](https://soheeyang.github.io/publication/yang2026multiverse/) — [阅读说明](../digests/agent-environments/2026/2026-11-09.md)
+- [MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses](https://soheeyang.github.io/publication/yang2026multiverse/) — [阅读说明](../digests/agent-environments/2026/2026-11-09.md) · [全文更新](../digests/agent-environments/2026/2026-12-01.md)
 
 - [GlobeBench: Evaluating Text-Based World Model Capabilities for Scalable Environment Simulations](https://arxiv.org/abs/2610.22708) · [阅读笔记](../digests/agent-environments/2026/2026-11-10.md)
 
@@ -242,3 +242,6 @@
 - [RECEIPT: Measuring and Repairing the Return Assumption of LLM Agents in Web Service Operations](https://arxiv.org/abs/2611.01930) · [阅读笔记](../digests/agent-environments/2026/2026-11-30.md)
 - [ChiProgramBench: Can LLM Agents Rebuild Efficient Circuits from Pin-Level Experiments?](https://arxiv.org/abs/2611.31082) · [阅读笔记](../digests/agent-environments/2026/2026-11-30.md)
 - [OpenRouter tool-bench](https://github.com/OpenRouterTeam/tool-bench) · [阅读笔记](../digests/agent-environments/2026/2026-11-30.md)
+- [Lightweight Tool Probing: Showing LLM Agents What Their Tools Return](https://arxiv.org/abs/2611.36974) · [阅读笔记](../digests/agent-environments/2026/2026-12-01.md)
+- [Spec-Test Coverage Gap: Detecting Overspecified Tests in SWE-Bench-Style Benchmarks](https://arxiv.org/abs/2611.31839) · [阅读笔记](../digests/agent-environments/2026/2026-12-01.md)
+- [When Tools Fail, Agents Fabricate: Silent Failure and Verification-First Oversight in Tool-Using LLM Agents](https://arxiv.org/abs/2611.28341) · [阅读笔记](../digests/agent-environments/2026/2026-12-01.md)

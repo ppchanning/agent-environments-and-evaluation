@@ -112,7 +112,7 @@
 - [Scaling Laws for Tool-Use Agents via Controllable Environment Synthesis](https://arxiv.org/abs/2610.37648) · [阅读笔记](../digests/agent-environments/2026/2026-11-08.md)
 - [APIFlow-Bench: Measuring Whether Agents Survive Long, Dependent API Workflows](https://arxiv.org/abs/2608.29128) · [阅读笔记](../digests/agent-environments/2026/2026-11-08.md)
 
-- [MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses](https://soheeyang.github.io/publication/yang2026multiverse/) — [阅读说明](../digests/agent-environments/2026/2026-11-09.md)
+- [MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses](https://soheeyang.github.io/publication/yang2026multiverse/) — [阅读说明](../digests/agent-environments/2026/2026-11-09.md) · [全文更新](../digests/agent-environments/2026/2026-12-01.md)
 
 - [EmailBench: A Benchmark for Evaluating LLM Agents on Enterprise Email and Productivity Tasks](https://arxiv.org/abs/2609.31906) · [阅读笔记](../digests/agent-environments/2026/2026-11-10.md)
 - [APIGen-MT: Agentic Pipeline for Multi-Turn Data Generation via Simulated Agent-Human Interplay](https://arxiv.org/abs/2504.03601) · [阅读笔记](../digests/agent-environments/2026/2026-11-11.md)
@@ -162,3 +162,6 @@
 - [GhostAPI-V: Evaluating Audited Diagnostics for Internal API Migration Repair](https://arxiv.org/abs/2611.33396) · [阅读笔记](../digests/agent-environments/2026/2026-11-29.md)
 - [RECEIPT: Measuring and Repairing the Return Assumption of LLM Agents in Web Service Operations](https://arxiv.org/abs/2611.01930) · [阅读笔记](../digests/agent-environments/2026/2026-11-30.md)
 - [OpenRouter tool-bench](https://github.com/OpenRouterTeam/tool-bench) · [阅读笔记](../digests/agent-environments/2026/2026-11-30.md)
+- [Lightweight Tool Probing: Showing LLM Agents What Their Tools Return](https://arxiv.org/abs/2611.36974) · [阅读笔记](../digests/agent-environments/2026/2026-12-01.md)
+- [OASIS: Static and Dynamic OpenAPI Specification Inference](https://arxiv.org/abs/2611.36386) · [阅读笔记](../digests/agent-environments/2026/2026-12-01.md)
+- [When Tools Fail, Agents Fabricate: Silent Failure and Verification-First Oversight in Tool-Using LLM Agents](https://arxiv.org/abs/2611.28341) · [阅读笔记](../digests/agent-environments/2026/2026-12-01.md)

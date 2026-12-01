@@ -162,7 +162,7 @@
 | [UserProxyBench: Evaluating LLM User Simulators for Agent Benchmarks and Training](https://arxiv.org/abs/2609.38043) | — | 2026-09-29 | preprint |
 | [Tycho: Active Abstraction with Programmatic World Models for ARC-AGI-3](https://arxiv.org/abs/2607.28287) | — | 2026-07-30 | preprint |
 | [Video2World: Benchmarking Coding Agents for Interactive World Modeling from Embodied Videos](https://arxiv.org/abs/2610.04432) | — | 2026-10-03；v3 2026-10-09 | preprint |
-| [MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses](https://soheeyang.github.io/publication/yang2026multiverse/) | — | 2026-09（作者页仅给月份） | author_abstract |
+| [MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses](https://arxiv.org/abs/2611.37957) | Yang, Sohee; Gun, Selcuk; Kassner, Nora; Mosquera-Gómez, Rafael; Chang, Minsuk; Jun, Yennie; Shangguan, Yuan; Liu, Julie; Shtacher, Idan Heimlich; Bevilacqua, Michele; Song, Yang; Rao, Abhijit; Lee, Sun Jae; Zhu, Eric; Li, Chenmei; Jain, Palak; Gupta, Abhirut; Zhu, Jifan; Narayan, Shashi; Lee, Stephan; Kolhar, Prateek; Rayasam, Anirudha; Li, Xiaowei; Bollacker, Kurt; Mattson, Peter; Geva, Mor; Bartolo, Max; Riedel, Sebastian | 2026-09（作者页仅给月份）；arXiv v1 2026-11-27 | arxiv_preprint |
 | [GlobeBench: Evaluating Text-Based World Model Capabilities for Scalable Environment Simulations](https://arxiv.org/abs/2610.22708) | — | 2026-10-15 | preprint |
 | [EmailBench: A Benchmark for Evaluating LLM Agents on Enterprise Email and Productivity Tasks](https://arxiv.org/abs/2609.31906) | — | 2026-09-25 | preprint |
 | [SentinelBench: A Benchmark for Long-Running Monitoring Agents](https://arxiv.org/abs/2606.05342) | — | 2026-06-03 | preprint |
@@ -230,3 +230,7 @@
 | [RECEIPT: Measuring and Repairing the Return Assumption of LLM Agents in Web Service Operations](https://arxiv.org/abs/2611.01930) | Boyang Yang; Ziyao Yang; Yu Zhang; Duo Chai; Xiaoming Chen; Haoye Tian | 2026-11-01 | arxiv_preprint |
 | [ChiProgramBench: Can LLM Agents Rebuild Efficient Circuits from Pin-Level Experiments?](https://arxiv.org/abs/2611.31082) | Tianrun Gou; Qingyao Yang; Wendong Xu; Liang Chen; Kuan Li; Ngai Wong | 2026-11-24 | arxiv_preprint |
 | [OpenRouter tool-bench](https://github.com/OpenRouterTeam/tool-bench) | OpenRouter | — | official_technical_benchmark |
+| [Lightweight Tool Probing: Showing LLM Agents What Their Tools Return](https://arxiv.org/abs/2611.36974) | Mao, Yuchen; Wen, Zhihao; Zhao, Yiwen; Dong, Sijie; Shi, Yuanyuan; Wang, Yimin; Wang, Pan; Wang, Hang; Lin, Yitong; Hu, Yihao; Yang, Jiang-Ming; Wu, Wei | 2026-11-30 | arxiv_preprint |
+| [OASIS: Static and Dynamic OpenAPI Specification Inference](https://arxiv.org/abs/2611.36386) | Mazhar, Hamza Bin; Wang, Yuqing; Nyyssölä, Jesse; Mäntylä, Mika V. | 2026-11-30 | arxiv_preprint |
+| [Spec-Test Coverage Gap: Detecting Overspecified Tests in SWE-Bench-Style Benchmarks](https://arxiv.org/abs/2611.31839) | Aggarwal, Avi; Hu, Yiran | 2026-11-25 | arxiv_preprint |
+| [When Tools Fail, Agents Fabricate: Silent Failure and Verification-First Oversight in Tool-Using LLM Agents](https://arxiv.org/abs/2611.28341) | Kaynar, Gün; Yan, Boshen; Kingsford, Carl | 2026-11-24 | arxiv_preprint |
