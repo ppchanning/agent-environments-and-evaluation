@@ -149,3 +149,5 @@
 - [OpenRouter tool-bench](https://github.com/OpenRouterTeam/tool-bench) · [阅读笔记](../digests/agent-environments/2026/2026-11-30.md)
 - [MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses](https://arxiv.org/abs/2611.37957) · [阅读笔记](../digests/agent-environments/2026/2026-12-01.md)
 - [When Tools Fail, Agents Fabricate: Silent Failure and Verification-First Oversight in Tool-Using LLM Agents](https://arxiv.org/abs/2611.28341) · [阅读笔记](../digests/agent-environments/2026/2026-12-01.md)
+- [DynamicMCPBench: A Trace-Grounded, Effect-Scored Benchmark for LLM Agents over Live MCP Servers](https://aclanthology.org/2026.emnlp-industry.202/) · [阅读笔记](../digests/agent-environments/2026/2026-12-02.md)
+- [Horizon-SRE](https://www.useocular.com/horizon/sre) · [阅读笔记](../digests/agent-environments/2026/2026-12-02.md)

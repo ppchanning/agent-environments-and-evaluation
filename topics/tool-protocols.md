@@ -165,3 +165,6 @@
 - [Lightweight Tool Probing: Showing LLM Agents What Their Tools Return](https://arxiv.org/abs/2611.36974) · [阅读笔记](../digests/agent-environments/2026/2026-12-01.md)
 - [OASIS: Static and Dynamic OpenAPI Specification Inference](https://arxiv.org/abs/2611.36386) · [阅读笔记](../digests/agent-environments/2026/2026-12-01.md)
 - [When Tools Fail, Agents Fabricate: Silent Failure and Verification-First Oversight in Tool-Using LLM Agents](https://arxiv.org/abs/2611.28341) · [阅读笔记](../digests/agent-environments/2026/2026-12-01.md)
+- [DynamicMCPBench: A Trace-Grounded, Effect-Scored Benchmark for LLM Agents over Live MCP Servers](https://aclanthology.org/2026.emnlp-industry.202/) · [阅读笔记](../digests/agent-environments/2026/2026-12-02.md)
+- [Run, Read Back, Refine: Observation Fidelity in Execution-Grounded EDA Agents](https://arxiv.org/abs/2611.19056) · [阅读笔记](../digests/agent-environments/2026/2026-12-02.md)
+- [Beyond Task Success: A Tool-Use Agent Efficiency Benchmark](https://arxiv.org/abs/2611.38972) · [阅读笔记](../digests/agent-environments/2026/2026-12-02.md)

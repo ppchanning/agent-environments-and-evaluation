@@ -4707,5 +4707,97 @@
     ],
     "provenance": "ai-assisted-literature-notes",
     "doi": "10.48550/arxiv.2611.28341"
+  },
+  {
+    "id": "doi:10.18653/2026.emnlp-industry.202",
+    "title": "DynamicMCPBench: A Trace-Grounded, Effect-Scored Benchmark for LLM Agents over Live MCP Servers",
+    "url": "https://aclanthology.org/2026.emnlp-industry.202/",
+    "authors": "Jerzy Kamiński; Ilya Galyukshev; Artem Kuznetsov; Sergey Chuprin; Kirill Redko; Aidar Shumbalov; Anna Kalyuzhnaya",
+    "doi": "10.18653/2026.emnlp-industry.202",
+    "first_published": "2026-10",
+    "type": "conference_paper",
+    "verified_version": "EMNLP 2026 Industry Track",
+    "verified_at": "2026-12-02",
+    "evidence": "基准先从真实 MCP 服务轨迹提取可核验的效果，再用缓存回放比较模型。4,651 个效果检查点中有 15.5% 接受至少两种可互换工具。对 246 条参考轨迹重发旧调用时，完成的 938 次调用中有 33% 返回完全相同的结果。",
+    "limitations": "替代工具可获评分认可，前提是回放缓存有相应结果。线上重放的返回变化可能包含服务数据随时间的变化。",
+    "read_first": "先看 §3.3–3.4、§4.2、§4.5 的回放和真实服务核查。",
+    "appearances": [
+      "digests/agent-environments/2026/2026-12-02.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2611.19056",
+    "title": "Run, Read Back, Refine: Observation Fidelity in Execution-Grounded EDA Agents",
+    "url": "https://arxiv.org/abs/2611.19056",
+    "authors": "Yang Liu; Shiwei Hou; Xiyuan Chen; Sen Yuan; Shao You; Feifan Chen; Wencheng Li; Shuyang Hu; Emma Xia; Xiaojing Lu; Wenchuan Zhang; Hao Wang; Fan Xu; Yanfeng Li; Hongwen Li; Yiming Zhu",
+    "arxiv": "2611.19056",
+    "doi": "10.48550/arxiv.2611.19056",
+    "first_published": "2026-11-14",
+    "type": "arxiv_preprint",
+    "verified_version": "v2",
+    "verified_at": "2026-12-02",
+    "evidence": "在四套真实商业 EDA 运行环境的 449 道任务上，固定同一模型、检索和执行条件，无回读、二元回读和完整回读的平均通过率分别为 68.8%、71.9% 和 76.5%。",
+    "limitations": "真实软件的观测设计可用于检验模拟工具返回应保留哪些信息。任务来自无法再分发的厂商材料，结论限于作者的运行条件。",
+    "read_first": "先看表 III，再对照执行回读与最终状态断言。",
+    "appearances": [
+      "digests/agent-environments/2026/2026-12-02.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "version_date": "2026-11-18"
+  },
+  {
+    "id": "arxiv:2611.38972",
+    "title": "Beyond Task Success: A Tool-Use Agent Efficiency Benchmark",
+    "url": "https://arxiv.org/abs/2611.38972",
+    "authors": "Yu Liu; Yuedong Tan; Zhilin Liu; Zhiwei Yang; Zheyuan Deng; Hanqi Feng; Wenxiao Zhang; Kunyu Peng; Radu Timofte; Youxing LI; Zixiang Peng; Di Wen; Junwei Zheng; Ruiping Liu; Yufan Chen; Guobin Zhao; Minheng Wu; Wenhao Guo; Zhiyuan Ma; Weitong Kong; Ruodi Zhang; Haiwen Sun; Jiazhen Meng; Qingshuo Lyu; Yanjing Li; Tingli Qian; Xuan Qi; Chenhao Zhang; Xiuwen Xi; Shaojie Zhang; Pei Fu; Jin B. Hong; Yanbing Liu; Jian Luan; Barnabas Poczos; Li Erran Li",
+    "arxiv": "2611.38972",
+    "first_published": "2026-12-01",
+    "type": "arxiv_preprint",
+    "verified_version": "v1",
+    "verified_at": "2026-12-02",
+    "evidence": "TAE-Bench 用证据图区分真正带来新证据的工具调用和重复试探。作者在固定 27 个 MCP 工具的配置上测了 191 道任务，有效交互率按单题非提交调用计算，再对成功且标注完整的任务等权平均。",
+    "limitations": "该指标可辅佐检查仿真轨迹的交互成本。失败轨迹和人工证据图遗漏的有效路径可能得不到体现。",
+    "read_first": "先看图 1 的同题轨迹和 §3–4 的指标定义。",
+    "appearances": [
+      "digests/agent-environments/2026/2026-12-02.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2610.17633",
+    "title": "Executable Prefix Values for Locating Agent Failures",
+    "url": "https://arxiv.org/abs/2610.17633",
+    "authors": "Bingyu Shen; Jiaqi Tang; Lan Wei; Yi Sheng; J. Jenny Li; Boyang Li",
+    "arxiv": "2610.17633",
+    "doi": "10.48550/arxiv.2610.17633",
+    "first_published": "2026-10-13",
+    "type": "arxiv_preprint",
+    "verified_version": "v1",
+    "verified_at": "2026-12-02",
+    "evidence": "研究重建固定代码工作区的中间状态，用同一代理多次分支执行来估计剩余成功机会。对其中一个代理的 47 条失败轨迹，四个评审模型共给出 188 个判断，仅 7 次命中作者按分支实验界定的关键下降点。",
+    "limitations": "这一参照依赖可恢复的工作区、后续策略、剩余预算和测试用例，可作为仿真中的分支验证思路。",
+    "read_first": "先看 §4、§5 和 §6.3–6.5 的状态重建与分支定义。",
+    "appearances": [
+      "digests/agent-environments/2026/2026-12-02.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "url:https://www.useocular.com/horizon/sre",
+    "title": "Horizon-SRE",
+    "url": "https://www.useocular.com/horizon/sre",
+    "authors": "Michael Moyo; Louis Murerwa",
+    "first_published": "2026-11-30",
+    "type": "official_benchmark",
+    "verified_version": "2026.11.30",
+    "verified_at": "2026-12-02",
+    "evidence": "Horizon-SRE 在可重置的虚构零售环境里组织六个共享上下文的应用。10 道事件任务同时检查修复结果、应保护的状态和行动记录。660 次计划尝试中有 644 次进入评分，最高单次得分为 0.909。",
+    "limitations": "结果适用于作者的任务和量表。部分沟通记录由固定模型参与评分。",
+    "read_first": "先看方法 §3.3 与实验协议，区分状态断言和沟通评分。",
+    "appearances": [
+      "digests/agent-environments/2026/2026-12-02.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
   }
 ]

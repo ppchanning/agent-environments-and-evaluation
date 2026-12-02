@@ -228,3 +228,6 @@
 - [MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses](https://arxiv.org/abs/2611.37957) · [阅读笔记](../digests/agent-environments/2026/2026-12-01.md)
 - [Spec-Test Coverage Gap: Detecting Overspecified Tests in SWE-Bench-Style Benchmarks](https://arxiv.org/abs/2611.31839) · [阅读笔记](../digests/agent-environments/2026/2026-12-01.md)
 - [When Tools Fail, Agents Fabricate: Silent Failure and Verification-First Oversight in Tool-Using LLM Agents](https://arxiv.org/abs/2611.28341) · [阅读笔记](../digests/agent-environments/2026/2026-12-01.md)
+- [Run, Read Back, Refine: Observation Fidelity in Execution-Grounded EDA Agents](https://arxiv.org/abs/2611.19056) · [阅读笔记](../digests/agent-environments/2026/2026-12-02.md)
+- [Executable Prefix Values for Locating Agent Failures](https://arxiv.org/abs/2610.17633) · [阅读笔记](../digests/agent-environments/2026/2026-12-02.md)
+- [Horizon-SRE](https://www.useocular.com/horizon/sre) · [阅读笔记](../digests/agent-environments/2026/2026-12-02.md)
