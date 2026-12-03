@@ -4799,5 +4799,95 @@
       "digests/agent-environments/2026/2026-12-02.md"
     ],
     "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2611.38887",
+    "title": "MockMaster: How to Automock Your Friends and Services",
+    "url": "https://arxiv.org/abs/2611.38887",
+    "authors": "S M Sadrul Islam Asif; Kennett Puerto; Earl T. Barr; Mark Marron",
+    "arxiv": "2611.38887",
+    "first_published": "2026-12-01",
+    "type": "arxiv_preprint",
+    "verified_version": "v1",
+    "verified_at": "2026-12-03",
+    "evidence": "MockMaster 按字段生成依赖服务响应，并采样异常分支。作者比较的十个 REST 服务中，生成替身触发 119 个去重 HTTP 500，基线触发 60 个。",
+    "limitations": "这是调用方测试的探索覆盖。测试没有用固定版本的真实服务逐输入核验生成响应。",
+    "read_first": "§5.2 图 6 和 §6 表 7–9。",
+    "appearances": [
+      "digests/agent-environments/2026/2026-12-03.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.01881",
+    "title": "EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability",
+    "url": "https://arxiv.org/abs/2612.01881",
+    "authors": "Dolly Sah; Tanmay Sah; Harshul Jain; Tanya Sah; Saroj Pradhan",
+    "arxiv": "2612.01881",
+    "first_published": "2026-12-02",
+    "type": "arxiv_preprint",
+    "verified_version": "v1",
+    "verified_at": "2026-12-03",
+    "evidence": "EnterpriseSim 用 SQL 断言检查仿真业务状态。20 项分层任务中，引导设置通过 19 项，包含更广工具、干扰和后台写入的设置通过 13 项。在其余条件维持时，加后台写入使 14 项降为 13 项。",
+    "limitations": "整体差距涉及多项条件；后台写入的单项对照只覆盖该样本。",
+    "read_first": "§3 和表 5B。",
+    "appearances": [
+      "digests/agent-environments/2026/2026-12-03.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2611.41768",
+    "title": "Nothing Is Harder Than Nothing, Until You Write It Down: Absence Conventions in Stateful Tool Use",
+    "url": "https://arxiv.org/abs/2611.41768",
+    "authors": "Marek Šuppa; Jaroslav Kopčan",
+    "arxiv": "2611.41768",
+    "first_published": "2026-12-01",
+    "type": "arxiv_preprint",
+    "verified_version": "v1",
+    "verified_at": "2026-12-03",
+    "evidence": "成对案例保持请求、初始状态和目标一致，并改变省略、空值或默认值的解释。执行器检查每个字段的最终存储状态。",
+    "limitations": "确定性构造和单次工具调用用于检验语义，结论限于测试的接口约定。",
+    "read_first": "§1 的签名例子和 §4。",
+    "appearances": [
+      "digests/agent-environments/2026/2026-12-03.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.00477",
+    "title": "Measuring Session State Recovery for Crashed LLM Agents",
+    "url": "https://arxiv.org/abs/2612.00477",
+    "authors": "Sahil Suneja; Evaline Ju; Maia Iyer; Malgorzata Steinder; Fabio Oliveira",
+    "arxiv": "2612.00477",
+    "first_published": "2026-12-02",
+    "type": "arxiv_preprint",
+    "verified_version": "v1",
+    "verified_at": "2026-12-03",
+    "evidence": "作者在 TauBench 与 AppWorld 的模型调用边界模拟中断。会话快照恢复已持久化的工具结果，工具端外部状态仍独立保留。",
+    "limitations": "结果尚未持久化时的外部写入处于不同失败边界；实验不足以覆盖这一场景。",
+    "read_first": "§IV-A、§V-B 和表 III–IV。",
+    "appearances": [
+      "digests/agent-environments/2026/2026-12-03.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.02437",
+    "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
+    "url": "https://arxiv.org/abs/2612.02437",
+    "authors": "Caroline Choi; Neil Band; Nick Rui; Sandra Yang; Zeyneb Kaya; Ludwig Schmidt; Tengyu Ma",
+    "arxiv": "2612.02437",
+    "first_published": "2026-12-02",
+    "type": "arxiv_preprint",
+    "verified_version": "v1",
+    "verified_at": "2026-12-03",
+    "evidence": "作者固定 YC-Bench 的 24 条命令序列，让语言模型替代 Python 状态更新。90 天与 1 年的平均终点资金相对误差分别为 3.91% 和 17.3%。",
+    "limitations": "固定序列隔离了决策差异；资金误差不能代表其他状态变量的偏差。",
+    "read_first": "附录 C.2.2–C.2.3 的固定回放和自主决策对照。",
+    "appearances": [
+      "digests/agent-environments/2026/2026-12-03.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
   }
 ]

@@ -151,3 +151,6 @@
 - [When Tools Fail, Agents Fabricate: Silent Failure and Verification-First Oversight in Tool-Using LLM Agents](https://arxiv.org/abs/2611.28341) · [阅读笔记](../digests/agent-environments/2026/2026-12-01.md)
 - [DynamicMCPBench: A Trace-Grounded, Effect-Scored Benchmark for LLM Agents over Live MCP Servers](https://aclanthology.org/2026.emnlp-industry.202/) · [阅读笔记](../digests/agent-environments/2026/2026-12-02.md)
 - [Horizon-SRE](https://www.useocular.com/horizon/sre) · [阅读笔记](../digests/agent-environments/2026/2026-12-02.md)
+- [MockMaster: How to Automock Your Friends and Services](https://arxiv.org/abs/2611.38887) · [阅读笔记](../digests/agent-environments/2026/2026-12-03.md)
+- [EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability](https://arxiv.org/abs/2612.01881) · [阅读笔记](../digests/agent-environments/2026/2026-12-03.md)
+- [Evaluating Open-Ended Decision-Making with LLM-as-Environment](https://arxiv.org/abs/2612.02437) · [阅读笔记](../digests/agent-environments/2026/2026-12-03.md)

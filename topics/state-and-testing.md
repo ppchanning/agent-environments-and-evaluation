@@ -231,3 +231,7 @@
 - [Run, Read Back, Refine: Observation Fidelity in Execution-Grounded EDA Agents](https://arxiv.org/abs/2611.19056) · [阅读笔记](../digests/agent-environments/2026/2026-12-02.md)
 - [Executable Prefix Values for Locating Agent Failures](https://arxiv.org/abs/2610.17633) · [阅读笔记](../digests/agent-environments/2026/2026-12-02.md)
 - [Horizon-SRE](https://www.useocular.com/horizon/sre) · [阅读笔记](../digests/agent-environments/2026/2026-12-02.md)
+- [EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability](https://arxiv.org/abs/2612.01881) · [阅读笔记](../digests/agent-environments/2026/2026-12-03.md)
+- [Nothing Is Harder Than Nothing, Until You Write It Down: Absence Conventions in Stateful Tool Use](https://arxiv.org/abs/2611.41768) · [阅读笔记](../digests/agent-environments/2026/2026-12-03.md)
+- [Measuring Session State Recovery for Crashed LLM Agents](https://arxiv.org/abs/2612.00477) · [阅读笔记](../digests/agent-environments/2026/2026-12-03.md)
+- [Evaluating Open-Ended Decision-Making with LLM-as-Environment](https://arxiv.org/abs/2612.02437) · [阅读笔记](../digests/agent-environments/2026/2026-12-03.md)

@@ -168,3 +168,7 @@
 - [DynamicMCPBench: A Trace-Grounded, Effect-Scored Benchmark for LLM Agents over Live MCP Servers](https://aclanthology.org/2026.emnlp-industry.202/) · [阅读笔记](../digests/agent-environments/2026/2026-12-02.md)
 - [Run, Read Back, Refine: Observation Fidelity in Execution-Grounded EDA Agents](https://arxiv.org/abs/2611.19056) · [阅读笔记](../digests/agent-environments/2026/2026-12-02.md)
 - [Beyond Task Success: A Tool-Use Agent Efficiency Benchmark](https://arxiv.org/abs/2611.38972) · [阅读笔记](../digests/agent-environments/2026/2026-12-02.md)
+- [MockMaster: How to Automock Your Friends and Services](https://arxiv.org/abs/2611.38887) · [阅读笔记](../digests/agent-environments/2026/2026-12-03.md)
+- [EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability](https://arxiv.org/abs/2612.01881) · [阅读笔记](../digests/agent-environments/2026/2026-12-03.md)
+- [Nothing Is Harder Than Nothing, Until You Write It Down: Absence Conventions in Stateful Tool Use](https://arxiv.org/abs/2611.41768) · [阅读笔记](../digests/agent-environments/2026/2026-12-03.md)
+- [Measuring Session State Recovery for Crashed LLM Agents](https://arxiv.org/abs/2612.00477) · [阅读笔记](../digests/agent-environments/2026/2026-12-03.md)
