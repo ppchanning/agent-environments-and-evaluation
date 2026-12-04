@@ -154,3 +154,6 @@
 - [MockMaster: How to Automock Your Friends and Services](https://arxiv.org/abs/2611.38887) · [阅读笔记](../digests/agent-environments/2026/2026-12-03.md)
 - [EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability](https://arxiv.org/abs/2612.01881) · [阅读笔记](../digests/agent-environments/2026/2026-12-03.md)
 - [Evaluating Open-Ended Decision-Making with LLM-as-Environment](https://arxiv.org/abs/2612.02437) · [阅读笔记](../digests/agent-environments/2026/2026-12-03.md)
+- [E-Bench: Benchmarking Multi-Step Tool-Use Agents in Real-World Product Scenarios](https://arxiv.org/abs/2607.23722) · [阅读笔记](../digests/agent-environments/2026/2026-12-04.md)
+- [AGIBenchmark: Evaluating General-Purpose AI Agents in Dynamic Stateful Environments](https://arxiv.org/abs/2611.40700) · [阅读笔记](../digests/agent-environments/2026/2026-12-04.md)
+- [DR Tulu 2: Scaling Simulated Environments for Deep Research Agents](https://arxiv.org/abs/2612.02821) · [阅读笔记](../digests/agent-environments/2026/2026-12-04.md)

@@ -254,3 +254,8 @@
 - [Nothing Is Harder Than Nothing, Until You Write It Down: Absence Conventions in Stateful Tool Use](https://arxiv.org/abs/2611.41768) · [阅读笔记](../digests/agent-environments/2026/2026-12-03.md)
 - [Measuring Session State Recovery for Crashed LLM Agents](https://arxiv.org/abs/2612.00477) · [阅读笔记](../digests/agent-environments/2026/2026-12-03.md)
 - [Evaluating Open-Ended Decision-Making with LLM-as-Environment](https://arxiv.org/abs/2612.02437) · [阅读笔记](../digests/agent-environments/2026/2026-12-03.md)
+- [On Tool Use and Selection Under Ambiguity](https://arxiv.org/abs/2612.03203) · [阅读笔记](../digests/agent-environments/2026/2026-12-04.md)
+- [GLIMPSE: Grounding LLM Agents In Live Map Services through Probing, Sampling, and Execution](https://arxiv.org/abs/2612.00323) · [阅读笔记](../digests/agent-environments/2026/2026-12-04.md)
+- [E-Bench: Benchmarking Multi-Step Tool-Use Agents in Real-World Product Scenarios](https://arxiv.org/abs/2607.23722) · [阅读笔记](../digests/agent-environments/2026/2026-12-04.md)
+- [AGIBenchmark: Evaluating General-Purpose AI Agents in Dynamic Stateful Environments](https://arxiv.org/abs/2611.40700) · [阅读笔记](../digests/agent-environments/2026/2026-12-04.md)
+- [DR Tulu 2: Scaling Simulated Environments for Deep Research Agents](https://arxiv.org/abs/2612.02821) · [阅读笔记](../digests/agent-environments/2026/2026-12-04.md)

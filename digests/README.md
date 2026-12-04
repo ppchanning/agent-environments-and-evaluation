@@ -6,6 +6,7 @@
 
 | 日期 | 阅读条目 |
 | --- | ---: |
+| [2026-12-04](agent-environments/2026/2026-12-04.md) | 5 |
 | [2026-12-03](agent-environments/2026/2026-12-03.md) | 5 |
 | [2026-12-02](agent-environments/2026/2026-12-02.md) | 5 |
 | [2026-12-01](agent-environments/2026/2026-12-01.md) | 5 |

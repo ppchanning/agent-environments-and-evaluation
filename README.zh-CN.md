@@ -26,13 +26,13 @@
 ## Updates
 
 <!-- updates-daily:start -->
+- **2026-12-04** — 新增 [5 篇论文](digests/agent-environments/2026/2026-12-04.md)。用仿真搜索训练，并核验回执不明的工具操作。
 - **2026-12-03** — 新增 [5 篇论文](digests/agent-environments/2026/2026-12-03.md)。用可执行参考环境测量仿真输出的偏差。
 - **2026-12-02** — 新增 [4 篇论文和 1 项基准](digests/agent-environments/2026/2026-12-02.md)。看缓存回放和实况回读各能捕捉哪些工具行为。
 - **2026-12-01** — 新增 [4 篇论文](digests/agent-environments/2026/2026-12-01.md)并修订 [1 条 MultiVerse 记录](digests/agent-environments/2026/2026-12-01.md)。看点是服务仿真覆盖和工具静默失败。
 - **2026-11-30** — 新增 [4 项研究资料](digests/agent-environments/2026/2026-11-30.md)，修订 [1 条 ThinkingBox 记录](digests/agent-environments/2026/2026-11-30.md)。看点是出错恢复与可重复的终态检查。
 - **2026-11-29** — 新增 [5 项研究资料](digests/agent-environments/2026/2026-11-29.md)，0 条修订，0 期补录。看点是工作区仿真与 GPU 回放如何对照真实执行。
 - **2026-11-28** — 新增 [5 项研究资料](digests/agent-environments/2026/2026-11-28.md)，0 条修订，0 期补录。看点是用真实云端测试验证本地仿真，以及通过公开接口验收行为。
-- **2026-11-27** — 新增 [2 篇论文](digests/agent-environments/2026/2026-11-27.md)。0 条修订，0 期补录。比较程序重建的评测预算，以及从同一个运行状态分叉的成本。
 <!-- updates-daily:end -->
 
 首页保留最近 7 天；[查看完整记录](CHANGELOG.zh-CN.md)。 过往记录按资料日期回溯，于 **2026-10-10** 仓库上线时补入，非历史发布记录。
@@ -75,7 +75,7 @@ npx skills add ppchanning/agent-environments-and-evaluation --skill agent-simula
 | 仿真是否保持了真实系统的状态和行为？ | [状态与行为验证](topics/state-and-testing.md) | 状态转移、隐藏动态、行为一致性与验证方法 |
 | 如何模拟 Agent 使用的工具和服务？ | [工具接口与服务仿真](topics/tool-protocols.md) | MCP / API 接口、工具反馈与有状态服务行为的阅读路径 |
 | 如何评价仿真质量及其中的 Agent 执行？ | [仿真可信度与执行评测](topics/agent-evaluation.md) | 仿真保真度、轨迹检查、结果验证和迁移限制的比较思路 |
-| 最近有哪些值得关注的仿真研究？ | [最新晨读](digests/agent-environments/2026/2026-12-03.md) · [历史归档](digests/README.md) | 每期推荐、方法解读、证据限制和原始来源 |
+| 最近有哪些值得关注的仿真研究？ | [最新晨读](digests/agent-environments/2026/2026-12-04.md) · [历史归档](digests/README.md) | 每期推荐、方法解读、证据限制和原始来源 |
 | 如何整理自己的相关工作表？ | [完整书目](resources/papers.md) · [JSON 数据](data/README.md) | 去重标识、来源、版本与出现记录，便于筛选和继续阅读 |
 
 适合构建 Agent 训练与测试环境的研究者、软件及工具服务模拟器开发者、世界模型与合成环境研究者，以及需要验证仿真状态和行为的系统开发者。首页提供[英文](README.md)与简体中文两个版本；阅读笔记和配套指南目前主要使用中文，保留英文题名与原始出处。
@@ -133,9 +133,9 @@ MCP / API 协议定义 Agent 与环境交互的接口，模拟器还需要实现
 ## Collection at a glance
 
 <!-- collection-stats:start -->
-截至 **2026-12-03**：**57 期晨读 · 236 项去重资料 · 4 条专题阅读路径**。
+截至 **2026-12-04**：**58 期晨读 · 241 项去重资料 · 4 条专题阅读路径**。
 
-晨读归档覆盖 2026-09-28 至 2026-12-03，日期范围内可能有缺期。新增与修订材料按日期归档，最新入口、主题索引和去重书目一起维护。
+晨读归档覆盖 2026-09-28 至 2026-12-04，日期范围内可能有缺期。新增与修订材料按日期归档，最新入口、主题索引和去重书目一起维护。
 <!-- collection-stats:end -->
 
 ## How to use this repository

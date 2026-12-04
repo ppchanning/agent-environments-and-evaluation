@@ -4889,5 +4889,96 @@
       "digests/agent-environments/2026/2026-12-03.md"
     ],
     "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.03203",
+    "title": "On Tool Use and Selection Under Ambiguity",
+    "url": "https://arxiv.org/abs/2612.03203",
+    "authors": "Charles Lovering; Adam Wiemerslage; Etha Tianze Hua; Michael Krumdick; Seth Ebner; Chris Tanner",
+    "arxiv": "2612.03203",
+    "first_published": "2026-12-02",
+    "type": "arxiv_preprint",
+    "verified_version": "v1",
+    "verified_at": "2026-12-04",
+    "evidence": "作者在两个检索领域共 807 题上控制工具文档的信息缺口。高推理设置下，使用聚合探索记录的下游测试结果分别为 90.5% 和 92.6%，移除记录后为 27.0% 和 59.5%。",
+    "limitations": "这些是受控检索工具的结果。可用来设计文档缺口实验，无法据此推断真实服务的写入行为。",
+    "read_first": "§4.1、§5.1–5.2 与表 3、14。",
+    "appearances": [
+      "digests/agent-environments/2026/2026-12-04.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.00323",
+    "title": "GLIMPSE: Grounding LLM Agents In Live Map Services through Probing, Sampling, and Execution",
+    "url": "https://arxiv.org/abs/2612.00323",
+    "authors": "Marzieh Mehdizadeh; Nathan Brown; Ricardo Castro Garcia",
+    "arxiv": "2612.00323",
+    "first_published": "2026-11-30",
+    "type": "arxiv_preprint",
+    "verified_version": "v1",
+    "verified_at": "2026-12-04",
+    "evidence": "GLIMPSE 从真实地图服务读取字段和值。相同模型和稠密检索器下，286 道可答题中，一次性规划答对 76 道，加入服务查询后答对 254 道。",
+    "limitations": "地图服务是实况参照。查询任务的结果可以帮助设计读接口的仿真检查，但未衡量写操作的保真度。",
+    "read_first": "§5–7 的可答题判分、缓存与采样消融。",
+    "appearances": [
+      "digests/agent-environments/2026/2026-12-04.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2607.23722",
+    "title": "E-Bench: Benchmarking Multi-Step Tool-Use Agents in Real-World Product Scenarios",
+    "url": "https://arxiv.org/abs/2607.23722",
+    "authors": "Weihuang Zheng; Tianyuan Zou; Eileen Ye; Alphet Liu; Youyong Kong; Ya-Qin Zhang; Duran Zheng; Maxm Pan",
+    "arxiv": "2607.23722",
+    "doi": "10.48550/arxiv.2607.23722",
+    "first_published": "2026-07-26",
+    "type": "arxiv_preprint",
+    "verified_version": "v1",
+    "verified_at": "2026-12-04",
+    "evidence": "E-Bench 用合成数据库支撑 323 道有状态任务，以数据库差分判分。每道任务在新副本中运行三次，作者报告 Kimi K3 的平均成功率为 73.79%，三次全过的比例为 58.82%。",
+    "limitations": "场景借鉴消费产品，环境和任务均为合成。三次全过衡量跨运行稳定性，无法代表对真实线上服务的覆盖。",
+    "read_first": "§3.2–3.5 的数据库构建和判分设计，以及表 3。",
+    "appearances": [
+      "digests/agent-environments/2026/2026-12-04.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2611.40700",
+    "title": "AGIBenchmark: Evaluating General-Purpose AI Agents in Dynamic Stateful Environments",
+    "url": "https://arxiv.org/abs/2611.40700",
+    "authors": "Genliang Zhu; Ziyuan Wang; Xiaobo Chen; Chu Wang",
+    "arxiv": "2611.40700",
+    "first_published": "2026-11-30",
+    "type": "arxiv_preprint",
+    "verified_version": "v1",
+    "verified_at": "2026-12-04",
+    "evidence": "AGIBenchmark 在合成任务里用相同的模糊回执表示两种隐藏状态。12 个状态任务乘 15 个配置，常规条件完成 70/180，操作已提交完成 67/180，未提交完成 14/180。",
+    "limitations": "结果限于这批任务、配置和回执条件。提交与未提交分组的完成率不能视作真实服务的故障率。",
+    "read_first": "§5、§7、表 7、14 和附录的回执设计。",
+    "appearances": [
+      "digests/agent-environments/2026/2026-12-04.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.02821",
+    "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
+    "url": "https://arxiv.org/abs/2612.02821",
+    "authors": "Zijian Chen; Gonçalo Faria; Jingming Zhuo; Rulin Shao; Shashank Gupta; Dongfu Jiang; Luke Zettlemoyer; Pang Wei Koh; Noah A. Smith; Faeze Brahman; Pradeep Dasigi; Akari Asai",
+    "arxiv": "2612.02821",
+    "first_published": "2026-12-01",
+    "type": "arxiv_preprint",
+    "verified_version": "v1",
+    "verified_at": "2026-12-04",
+    "evidence": "DR-Anything 联合生成任务、判分器及本地搜索环境。作者在三个领域做配对训练并统一在线评测。通用网页域的 16 张轨迹 GPU、24 活跃小时对照中，本地搜索完成 320 次更新，缓存网页搜索完成 211 次。",
+    "limitations": "这是指定语料与算力条件下的训练对照，不能代表其他语料、时效要求或带写操作的服务。",
+    "read_first": "§3.2–3.3、§6.1–6.2 与图 2、4。",
+    "appearances": [
+      "digests/agent-environments/2026/2026-12-04.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
   }
 ]
