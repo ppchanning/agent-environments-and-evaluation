@@ -157,3 +157,5 @@
 - [E-Bench: Benchmarking Multi-Step Tool-Use Agents in Real-World Product Scenarios](https://arxiv.org/abs/2607.23722) · [阅读笔记](../digests/agent-environments/2026/2026-12-04.md)
 - [AGIBenchmark: Evaluating General-Purpose AI Agents in Dynamic Stateful Environments](https://arxiv.org/abs/2611.40700) · [阅读笔记](../digests/agent-environments/2026/2026-12-04.md)
 - [DR Tulu 2: Scaling Simulated Environments for Deep Research Agents](https://arxiv.org/abs/2612.02821) · [阅读笔记](../digests/agent-environments/2026/2026-12-04.md)
+- [ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents](https://arxiv.org/abs/2612.03336) · [阅读笔记](../digests/agent-environments/2026/2026-12-05.md)
+- [CommerceAgentBench: Benchmarking Long-Horizon Agents in High-Fidelity, Stateful, and Reproducible Replicas of Real Online Services](https://github.com/Accio-org/CommerceAgentBench) · [阅读笔记](../digests/agent-environments/2026/2026-12-05.md)

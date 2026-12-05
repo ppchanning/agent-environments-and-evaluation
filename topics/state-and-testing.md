@@ -237,3 +237,8 @@
 - [Evaluating Open-Ended Decision-Making with LLM-as-Environment](https://arxiv.org/abs/2612.02437) · [阅读笔记](../digests/agent-environments/2026/2026-12-03.md)
 - [E-Bench: Benchmarking Multi-Step Tool-Use Agents in Real-World Product Scenarios](https://arxiv.org/abs/2607.23722) · [阅读笔记](../digests/agent-environments/2026/2026-12-04.md)
 - [AGIBenchmark: Evaluating General-Purpose AI Agents in Dynamic Stateful Environments](https://arxiv.org/abs/2611.40700) · [阅读笔记](../digests/agent-environments/2026/2026-12-04.md)
+- [ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents](https://arxiv.org/abs/2612.03336) · [阅读笔记](../digests/agent-environments/2026/2026-12-05.md)
+- [CommerceAgentBench: Benchmarking Long-Horizon Agents in High-Fidelity, Stateful, and Reproducible Replicas of Real Online Services](https://github.com/Accio-org/CommerceAgentBench) · [阅读笔记](../digests/agent-environments/2026/2026-12-05.md)
+- [Diagnosing State Validity in Agent-Generated Code](https://arxiv.org/abs/2612.05893) · [阅读笔记](../digests/agent-environments/2026/2026-12-05.md)
+- [Trace Comparison for Actionable Diagnostics and Improvement of Agentic Systems](https://arxiv.org/abs/2612.04118) · [阅读笔记](../digests/agent-environments/2026/2026-12-05.md)
+- [Task Success Is Not Enough: Side-effect-Aware Evaluation of Tool-Using Language Model Agents](https://arxiv.org/abs/2610.34167) · [阅读笔记](../digests/agent-environments/2026/2026-12-05.md)
