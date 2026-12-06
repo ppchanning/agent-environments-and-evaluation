@@ -159,3 +159,6 @@
 - [DR Tulu 2: Scaling Simulated Environments for Deep Research Agents](https://arxiv.org/abs/2612.02821) · [阅读笔记](../digests/agent-environments/2026/2026-12-04.md)
 - [ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents](https://arxiv.org/abs/2612.03336) · [阅读笔记](../digests/agent-environments/2026/2026-12-05.md)
 - [CommerceAgentBench: Benchmarking Long-Horizon Agents in High-Fidelity, Stateful, and Reproducible Replicas of Real Online Services](https://github.com/Accio-org/CommerceAgentBench) · [阅读笔记](../digests/agent-environments/2026/2026-12-05.md)
+- [Screen2Bench: From Screen Recordings to Faithful and Verifiable Computer-Use Benchmarks](https://arxiv.org/abs/2611.39246) · [阅读笔记](../digests/agent-environments/2026/2026-12-06.md)
+- [A Matter of TASTE: Improving Coverage and Difficulty of Agent Benchmarks](https://arxiv.org/abs/2605.28556v3) · [阅读笔记](../digests/agent-environments/2026/2026-12-06.md)
+- [MuddleBench: Benchmarking LLM Agents Across Surface Ambiguity and Information Completeness](https://arxiv.org/abs/2612.05041) · [阅读笔记](../digests/agent-environments/2026/2026-12-06.md)

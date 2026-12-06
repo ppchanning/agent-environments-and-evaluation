@@ -5073,5 +5073,105 @@
       "digests/agent-environments/2026/2026-12-05.md"
     ],
     "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2611.39246",
+    "title": "Screen2Bench: From Screen Recordings to Faithful and Verifiable Computer-Use Benchmarks",
+    "url": "https://arxiv.org/abs/2611.39246",
+    "arxiv": "2611.39246",
+    "doi": "10.48550/arxiv.2611.39246",
+    "authors": "Yash Maheshwari; Kaustubh D. Dhole; Suhana Bedi; Nigam H. Shah",
+    "first_published": "2026-11-29",
+    "type": "arxiv_preprint",
+    "verified_version": "v1",
+    "version_date": "2026-11-29",
+    "verified_at": "2026-12-06",
+    "evidence": "从屏幕录制重建交互环境并自动生成任务和可执行验收。等预算对照中，事前授权可用任务为 13/15 对 2/14；适用字段替换错误的检出为 80/80 对 94/114。",
+    "limitations": "测试覆盖三个模拟应用，两组各自出题且配对共享构建。未验证录制之外的交互或真实后台行为。",
+    "read_first": "第 3.3–3.5 节与附录 D，分别核查重建和验收器测量。",
+    "appearances": [
+      "digests/agent-environments/2026/2026-12-06.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.04590",
+    "title": "Which Read Supplied That Reply? Auditing Shared and Cached MCP Work",
+    "url": "https://arxiv.org/abs/2612.04590",
+    "arxiv": "2612.04590",
+    "doi": "10.48550/arxiv.2612.04590",
+    "authors": "Jie Pan; Weicheng Wang",
+    "first_published": "2026-12-02",
+    "type": "arxiv_preprint",
+    "verified_version": "v1",
+    "version_date": "2026-12-02",
+    "verified_at": "2026-12-06",
+    "evidence": "用受控只读 MCP 请求区分直接上游读取、等待共享任务和持久缓存命中。Academic Tools 四轮共 24 条回复，缓存标记可识别 12 个持久命中，但其余 8 个直接读取与 4 个等待交付需要更多观测。",
+    "limitations": "合成上游及按设计安排的请求时序限定了结果。面向仿真器的可借鉴之处是保留交付来源，证据不涉及写入或任意生产负载。",
+    "read_first": "第 4.3–4.4 节和表 4–6，对照回复标志与写入历史。",
+    "appearances": [
+      "digests/agent-environments/2026/2026-12-06.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2605.28556",
+    "title": "A Matter of TASTE: Improving Coverage and Difficulty of Agent Benchmarks",
+    "url": "https://arxiv.org/abs/2605.28556v3",
+    "arxiv": "2605.28556",
+    "doi": "10.48550/arxiv.2605.28556",
+    "authors": "Tomer Keren; Nitay Calderon; Asaf Yehudai; Yotam Perlitz; Michal Shmueli-Scheuer; Roi Reichart",
+    "first_published": "2026-05-27",
+    "type": "arxiv_preprint",
+    "verified_version": "v3",
+    "version_date": "2026-11-24",
+    "verified_at": "2026-12-06",
+    "evidence": "先生成有效工具序列，再反推任务并提高难度。固定 Gemini-3-Flash 的 Agent 与用户模拟配置时，两组各 114 项零售任务的一次状态通过率为 0.88 和 0.44。v3 增加同长度序列对照和 AppWorld 扩展。",
+    "limitations": "序列覆盖和难度同时变化。AppWorld 每模型每任务集只运行一轮，新增的直接提示基线没有全面验证任务可行性。",
+    "read_first": "第 3–5 节及附录 C.6，检查合成任务对比使用的对照条件。",
+    "appearances": [
+      "digests/agent-environments/2026/2026-12-06.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2611.37418",
+    "title": "AMoRE: An agentic framework for end-to-end metamorphic testing of web applications",
+    "url": "https://arxiv.org/abs/2611.37418",
+    "arxiv": "2611.37418",
+    "doi": "10.48550/arxiv.2611.37418",
+    "authors": "Andrei Coman; José Luis Fernández Alemán; Begoña Moros Valle",
+    "first_published": "2026-11-27",
+    "type": "arxiv_preprint",
+    "verified_version": "v1",
+    "version_date": "2026-11-27",
+    "verified_at": "2026-12-06",
+    "evidence": "将变形关系用于网页应用的功能测试，可为仿真器设计跨输入的一致性检查。100 次探索产生 63 个可编译测试，48 个完成首次执行，22 个全部通过。",
+    "limitations": "实验执行对象是网页应用。人工复核的 26 个失败未确认网站缺陷，缺少人工基线与已知缺陷对照，无法估计缺陷检出率。",
+    "read_first": "第 2–3 节和表 4，核对编译、运行、通过与确认缺陷的分母。",
+    "appearances": [
+      "digests/agent-environments/2026/2026-12-06.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.05041",
+    "title": "MuddleBench: Benchmarking LLM Agents Across Surface Ambiguity and Information Completeness",
+    "url": "https://arxiv.org/abs/2612.05041",
+    "arxiv": "2612.05041",
+    "doi": "10.48550/arxiv.2612.05041",
+    "authors": "Beiduo Chen; Muxi Chen; Wenyu Jiang; Jianhuan Zhuo; Tianwen Jiang; Qiuyong Xiao; Jihong Zhang; Barbara Plank",
+    "first_published": "2026-12-03",
+    "type": "arxiv_preprint",
+    "verified_version": "v1",
+    "version_date": "2026-12-03",
+    "verified_at": "2026-12-06",
+    "evidence": "配对改变需求表述和信息是否齐备，以评测先执行、询问或猜值的首次决策。主集 1929 个配对条目覆盖 14 个模型；缺少信息且没有标准澄清时，13 个模型的大多数运行采用猜值或请求确认猜值。",
+    "limitations": "测量集中于首个动作，部分构建模型也参加评测。单步微调还降低了原多轮任务的完成率。",
+    "read_first": "第 3–4 节和附录 O，将首步行为与完整任务表现分别记录。",
+    "appearances": [
+      "digests/agent-environments/2026/2026-12-06.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
   }
 ]

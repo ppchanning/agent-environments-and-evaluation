@@ -242,3 +242,7 @@
 - [Diagnosing State Validity in Agent-Generated Code](https://arxiv.org/abs/2612.05893) · [阅读笔记](../digests/agent-environments/2026/2026-12-05.md)
 - [Trace Comparison for Actionable Diagnostics and Improvement of Agentic Systems](https://arxiv.org/abs/2612.04118) · [阅读笔记](../digests/agent-environments/2026/2026-12-05.md)
 - [Task Success Is Not Enough: Side-effect-Aware Evaluation of Tool-Using Language Model Agents](https://arxiv.org/abs/2610.34167) · [阅读笔记](../digests/agent-environments/2026/2026-12-05.md)
+- [Screen2Bench: From Screen Recordings to Faithful and Verifiable Computer-Use Benchmarks](https://arxiv.org/abs/2611.39246) · [阅读笔记](../digests/agent-environments/2026/2026-12-06.md)
+- [Which Read Supplied That Reply? Auditing Shared and Cached MCP Work](https://arxiv.org/abs/2612.04590) · [阅读笔记](../digests/agent-environments/2026/2026-12-06.md)
+- [A Matter of TASTE: Improving Coverage and Difficulty of Agent Benchmarks](https://arxiv.org/abs/2605.28556v3) · [阅读笔记](../digests/agent-environments/2026/2026-12-06.md)
+- [AMoRE: An agentic framework for end-to-end metamorphic testing of web applications](https://arxiv.org/abs/2611.37418) · [阅读笔记](../digests/agent-environments/2026/2026-12-06.md)

@@ -179,3 +179,6 @@
 - [CommerceAgentBench: Benchmarking Long-Horizon Agents in High-Fidelity, Stateful, and Reproducible Replicas of Real Online Services](https://github.com/Accio-org/CommerceAgentBench) · [阅读笔记](../digests/agent-environments/2026/2026-12-05.md)
 - [Trace Comparison for Actionable Diagnostics and Improvement of Agentic Systems](https://arxiv.org/abs/2612.04118) · [阅读笔记](../digests/agent-environments/2026/2026-12-05.md)
 - [Task Success Is Not Enough: Side-effect-Aware Evaluation of Tool-Using Language Model Agents](https://arxiv.org/abs/2610.34167) · [阅读笔记](../digests/agent-environments/2026/2026-12-05.md)
+- [Which Read Supplied That Reply? Auditing Shared and Cached MCP Work](https://arxiv.org/abs/2612.04590) · [阅读笔记](../digests/agent-environments/2026/2026-12-06.md)
+- [A Matter of TASTE: Improving Coverage and Difficulty of Agent Benchmarks](https://arxiv.org/abs/2605.28556v3) · [阅读笔记](../digests/agent-environments/2026/2026-12-06.md)
+- [MuddleBench: Benchmarking LLM Agents Across Surface Ambiguity and Information Completeness](https://arxiv.org/abs/2612.05041) · [阅读笔记](../digests/agent-environments/2026/2026-12-06.md)

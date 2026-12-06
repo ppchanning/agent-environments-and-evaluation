@@ -6,6 +6,8 @@
 
 Earlier entries follow material dates, backfilled at the repository launch on **2026-10-10**. These dates describe existing material, rather than earlier GitHub publication. Counts refer to unique entries linked to each issue in the structured catalogs, not first-time additions. Older digests without catalog entries are counted as issues only. Missing dates have no invented activity.
 
+- **2026-12-06** — Added [5 papers](digests/agent-environments/2026/2026-12-06.md). Turning screen recordings into benchmarks and tracing the origins of tool replies.
+
 - **2026-12-05** — Added [4 papers and 1 benchmark](digests/agent-environments/2026/2026-12-05.md). Generating repository-based environments and checking stateful service replicas.
 
 - **2026-12-04** — Added [5 papers](digests/agent-environments/2026/2026-12-04.md). Training with simulated search and verifying ambiguous tool outcomes.
