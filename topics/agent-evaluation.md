@@ -114,7 +114,7 @@
 - [StateMirror: Pre-Execution Detection of Hallucinated Tool Calls in Coding Agents](https://arxiv.org/abs/2610.32648) · [阅读笔记](../digests/agent-environments/2026/2026-10-27.md)
 - [TESS: LLM-guided Translation, Exploration, Simulation, and Search for Embodied Task Planning](https://arxiv.org/abs/2610.25930) · [阅读笔记](../digests/agent-environments/2026/2026-10-27.md)
 - [How Much of a Harness Does a Strong Agent Need for Autonomous ML Engineering?](https://arxiv.org/abs/2609.40303) · [阅读笔记](../digests/agent-environments/2026/2026-10-27.md)
-- [Agents are systems, not models: Rethinking agentic evaluation](https://arxiv.org/abs/2610.01618) · [阅读笔记](../digests/agent-environments/2026/2026-10-27.md)
+- [Agents are systems, not models: Rethinking agentic evaluation](https://arxiv.org/abs/2610.01618) · [阅读笔记](../digests/agent-environments/2026/2026-10-27.md) · [v2 更新](../digests/agent-environments/2026/2026-12-07.md#3-agents-are-systems-not-models-rethinking-agentic-evaluation)
 
 ## 2026-10-28：重建与验收证据
 
@@ -269,3 +269,6 @@
 - [A Matter of TASTE: Improving Coverage and Difficulty of Agent Benchmarks](https://arxiv.org/abs/2605.28556v3) · [阅读笔记](../digests/agent-environments/2026/2026-12-06.md)
 - [AMoRE: An agentic framework for end-to-end metamorphic testing of web applications](https://arxiv.org/abs/2611.37418) · [阅读笔记](../digests/agent-environments/2026/2026-12-06.md)
 - [MuddleBench: Benchmarking LLM Agents Across Surface Ambiguity and Information Completeness](https://arxiv.org/abs/2612.05041) · [阅读笔记](../digests/agent-environments/2026/2026-12-06.md)
+- [Who's Asking? A Role-Conditioned Benchmark for Operational Reasoning in Enterprise Agents](https://arxiv.org/abs/2612.03696v1) · [阅读笔记](../digests/agent-environments/2026/2026-12-07.md)
+- [HarnessTax: How Much Does the Harness Matter for Coding Agents?](https://arxiv.org/abs/2612.05657v1) · [阅读笔记](../digests/agent-environments/2026/2026-12-07.md)
+- [Cancellation Is Not Reclamation: Cleanup Ownership and Resource Accounting in Software-Agent Evaluation](https://arxiv.org/abs/2612.04803v1) · [阅读笔记](../digests/agent-environments/2026/2026-12-07.md)

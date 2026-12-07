@@ -26,13 +26,13 @@ Use the collection to choose environment designs, compare the conditions suited 
 ## Updates
 
 <!-- updates-daily:start -->
+- **2026-12-07** — Added [4 papers](digests/agent-environments/2026/2026-12-07.md) and revised [1 existing entry](digests/agent-environments/2026/2026-12-07.md#3-agents-are-systems-not-models-rethinking-agentic-evaluation). Enterprise simulation, execution cost, and resource cleanup.
 - **2026-12-06** — Added [5 papers](digests/agent-environments/2026/2026-12-06.md). Turning screen recordings into benchmarks and tracing the origins of tool replies.
 - **2026-12-05** — Added [4 papers and 1 benchmark](digests/agent-environments/2026/2026-12-05.md). Generating repository-based environments and checking stateful service replicas.
 - **2026-12-04** — Added [5 papers](digests/agent-environments/2026/2026-12-04.md). Training with simulated search and verifying ambiguous tool outcomes.
 - **2026-12-03** — Added [5 papers](digests/agent-environments/2026/2026-12-03.md). How simulator outputs drift from executable reference environments.
 - **2026-12-02** — Added [4 papers and 1 benchmark](digests/agent-environments/2026/2026-12-02.md). How cached replay and live readback capture different parts of tool behavior.
 - **2026-12-01** — Added [4 papers](digests/agent-environments/2026/2026-12-01.md) and revised [1 MultiVerse entry](digests/agent-environments/2026/2026-12-01.md). Service simulation coverage and silent tool failure.
-- **2026-11-30** — Added [4 research resources](digests/agent-environments/2026/2026-11-30.md) and revised [1 ThinkingBox entry](digests/agent-environments/2026/2026-11-30.md). Error recovery and repeatable terminal-state checks.
 <!-- updates-daily:end -->
 
 Last 7 days here; [full update history](CHANGELOG.md). Earlier entries follow material dates, backfilled on **2026-10-10**, when this repository launched.
@@ -133,9 +133,9 @@ Topic indexes support comparison across methods, dated archives support continue
 ## Collection at a glance
 
 <!-- collection-stats:start -->
-As of **2026-12-06**: **60 reading issues · 251 deduplicated resources · 4 topical reading paths**.
+As of **2026-12-07**: **61 reading issues · 255 deduplicated resources · 4 topical reading paths**.
 
-The reading archive covers 2026-09-28 through 2026-12-06, with possible gaps within that date range. New and revised material is archived by date, with current entry points, topic indexes, and the deduplicated bibliography maintained together.
+The reading archive covers 2026-09-28 through 2026-12-07, with possible gaps within that date range. New and revised material is archived by date, with current entry points, topic indexes, and the deduplicated bibliography maintained together.
 <!-- collection-stats:end -->
 
 ## How to use this repository

@@ -126,7 +126,7 @@
 | [StateMirror: Pre-Execution Detection of Hallucinated Tool Calls in Coding Agents](https://arxiv.org/abs/2610.32648) | Shiwen Shan, Yintong Huo, Zhiying Wu, Yuxin Su | 2026-10-23 | preprint |
 | [TESS: LLM-guided Translation, Exploration, Simulation, and Search for Embodied Task Planning](https://arxiv.org/abs/2610.25930) | Peiran Xu, Yixiang Yang, Jinghan Li, Fei Li, Cao Sheng, JiaZhong Yu, Yadong Mu | 2026-10-19 | preprint |
 | [How Much of a Harness Does a Strong Agent Need for Autonomous ML Engineering?](https://arxiv.org/abs/2609.40303) | Kirill Brilliantov, Alejandro Hernández-Cano, Emmanuel Abbé | 2026-09-30 | preprint |
-| [Agents are systems, not models: Rethinking agentic evaluation](https://arxiv.org/abs/2610.01618) | Luis Wiedmann, Leander Girrbach, Cordelia Schmid, Zeynep Akata | 2026-10-01 | preprint |
+| [Agents are systems, not models: Rethinking agentic evaluation](https://arxiv.org/abs/2610.01618v2) | Luis Wiedmann, Leander Girrbach, Cordelia Schmid, Zeynep Akata | 2026-10-01 | preprint |
 | [From Dead Code and Static Requirements to Working Engines: Software Revival with Coding Agents](https://arxiv.org/abs/2609.36161) | Tianyu Liu, Dingyuan Dai, Yufan Du, Zhen Yang | 2026-09-28 | preprint |
 | [VeriEvolve: Evaluator-First Evolution for Tool-Using Agents](https://arxiv.org/abs/2610.29005) | Yueshen Li, Kamer Ali Yuksel, Gokhan Tur, Dilek Hakkani-Tür, João Pedro Maia | 2026-10-21 | preprint |
 | [CRM-Agent-Bench: Benchmarking Tool-Using Agents in Stateful Enterprise Environments](https://arxiv.org/abs/2610.32004) | Monojit Banerjee, Zhujun Lan, Defu Cao | 2026-10-23 | preprint |
@@ -259,3 +259,7 @@
 | [A Matter of TASTE: Improving Coverage and Difficulty of Agent Benchmarks](https://arxiv.org/abs/2605.28556v3) | Tomer Keren; Nitay Calderon; Asaf Yehudai; Yotam Perlitz; Michal Shmueli-Scheuer; Roi Reichart | 2026-05-27 | arxiv_preprint |
 | [AMoRE: An agentic framework for end-to-end metamorphic testing of web applications](https://arxiv.org/abs/2611.37418) | Andrei Coman; José Luis Fernández Alemán; Begoña Moros Valle | 2026-11-27 | arxiv_preprint |
 | [MuddleBench: Benchmarking LLM Agents Across Surface Ambiguity and Information Completeness](https://arxiv.org/abs/2612.05041) | Beiduo Chen; Muxi Chen; Wenyu Jiang; Jianhuan Zhuo; Tianwen Jiang; Qiuyong Xiao; Jihong Zhang; Barbara Plank | 2026-12-03 | arxiv_preprint |
+| [Who's Asking? A Role-Conditioned Benchmark for Operational Reasoning in Enterprise Agents](https://arxiv.org/abs/2612.03696) | Trishala Jayesh Ahalpara; Jesica Bauer | 2026-12-03 | arxiv_preprint |
+| [Synthesis Through Simulation: Generating Coherent Enterprise Data via Scalable Agent-System Interaction](https://arxiv.org/abs/2610.10549) | Yipeng Li; Ashutosh Hathidara; Jane Lo; Harshavardhan Abichandani; Gunraj Singh; Atin Ghosh | 2026-10 | arxiv_preprint |
+| [HarnessTax: How Much Does the Harness Matter for Coding Agents?](https://arxiv.org/abs/2612.05657) | Melissa Z. Pan; Shuo Yang; Negar Arabzadeh; Wei-Lin Chiang; Ion Stoica; Matei Zaharia | 2026-12-04 | arxiv_preprint |
+| [Cancellation Is Not Reclamation: Cleanup Ownership and Resource Accounting in Software-Agent Evaluation](https://arxiv.org/abs/2612.04803) | You Liu; Quanchao Lu | 2026-12-04 | arxiv_preprint |

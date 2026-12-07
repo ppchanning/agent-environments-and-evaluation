@@ -162,3 +162,4 @@
 - [Screen2Bench: From Screen Recordings to Faithful and Verifiable Computer-Use Benchmarks](https://arxiv.org/abs/2611.39246) · [阅读笔记](../digests/agent-environments/2026/2026-12-06.md)
 - [A Matter of TASTE: Improving Coverage and Difficulty of Agent Benchmarks](https://arxiv.org/abs/2605.28556v3) · [阅读笔记](../digests/agent-environments/2026/2026-12-06.md)
 - [MuddleBench: Benchmarking LLM Agents Across Surface Ambiguity and Information Completeness](https://arxiv.org/abs/2612.05041) · [阅读笔记](../digests/agent-environments/2026/2026-12-06.md)
+- [Synthesis Through Simulation: Generating Coherent Enterprise Data via Scalable Agent-System Interaction](https://arxiv.org/abs/2610.10549v2) · [阅读笔记](../digests/agent-environments/2026/2026-12-07.md)

@@ -2665,19 +2665,20 @@
     "team": "TUM／MCML、Helmholtz Munich、Inria等",
     "arxiv": "2610.01618",
     "url": "https://arxiv.org/abs/2610.01618",
-    "fulltext_url": "https://arxiv.org/html/2610.01618v1",
+    "fulltext_url": "https://arxiv.org/html/2610.01618v2",
     "type": "preprint",
     "first_published": "2026-10-01",
-    "verified_version": "v1",
-    "version_date": "2026-10-01",
-    "evidence": "四科学任务，432配置各5次主实验8640运行；有效尝试约54%方差来自同配置波动；Sonnet5预算效应超过资料。",
-    "read_first": "第3.1节、表2—3及第4.3节",
-    "verified_at": "2026-10-27T07:02:37.460273+08:00",
+    "verified_version": "v2",
+    "version_date": "2026-12-01",
+    "evidence": "四科学任务，432配置各5次主实验8640运行；有效尝试约54%方差来自同配置波动；Sonnet5预算效应超过资料。 v2：v2 增加两项跨领域任务，每项 36 个配置各运行 5 次。任务信息在追加任务中仍影响最大，两任务中重复运行有时完成、有时未完成的配置分别占 14% 和 8%，原四任务同口径子集为 42%。",
+    "read_first": "v2 第 4.3 节、附录 A.10 表 19，并对照 v1。",
+    "verified_at": "2026-12-07",
     "id": "arxiv:2610.01618",
-    "limitations": "每任务432配置、各重复5次，主实验8640运行。有效尝试子集中约54%的分数方差来自同配置重复波动，不是54%的失败率。Qwen网格资料量影响最大，Sonnet5预算作用超过资料；提供评分工具比自查措辞更能改变验证行为，成本也上升。结论受四任务和已测骨干限制，不能推广为普遍配置排序。",
+    "limitations": "每任务432配置、各重复5次，主实验8640运行。有效尝试子集中约54%的分数方差来自同配置重复波动，不是54%的失败率。Qwen网格资料量影响最大，Sonnet5预算作用超过资料；提供评分工具比自查措辞更能改变验证行为，成本也上升。结论受四任务和已测骨干限制，不能推广为普遍配置排序。 v2：追加实验固定了推理和自查配置。原有四任务证据另见 v1 阅读笔记。该配置分析可指导仿真评测对照设计，实验使用实际计算任务。",
     "verification": "上游已核原始版本页及相关方法、实验和局限；本汇编未独立复现",
     "appearances": [
-      "digests/agent-environments/2026/2026-10-27.md"
+      "digests/agent-environments/2026/2026-10-27.md",
+      "digests/agent-environments/2026/2026-12-07.md"
     ],
     "provenance": "ai-assisted-literature-notes"
   },
@@ -5173,5 +5174,89 @@
       "digests/agent-environments/2026/2026-12-06.md"
     ],
     "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.03696",
+    "title": "Who's Asking? A Role-Conditioned Benchmark for Operational Reasoning in Enterprise Agents",
+    "url": "https://arxiv.org/abs/2612.03696",
+    "first_published": "2026-12-03",
+    "type": "arxiv_preprint",
+    "verified_at": "2026-12-07",
+    "evidence": "在冻结的 ServiceNow 开发实例中，三类业务角色从同一记录判断不同的行动。参考脚本使用与代理相同的工具，每题 2–7 次调用解出全部 12 道完整角色题。两模型均解出 5/12，成功题目只重合 3 道。",
+    "limitations": "每题每模型只执行一次。代码和快照需索取。该真实服务快照可用于思考仿真器如何保留角色权限和可见状态。",
+    "read_first": "第 3–4 节、表 1 和附录 H.5。",
+    "appearances": [
+      "digests/agent-environments/2026/2026-12-07.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "arxiv": "2612.03696",
+    "doi": "10.48550/arxiv.2612.03696",
+    "fulltext_url": "https://arxiv.org/html/2612.03696v1",
+    "verified_version": "v1",
+    "version_date": "2026-12-02",
+    "authors": "Trishala Jayesh Ahalpara; Jesica Bauer"
+  },
+  {
+    "id": "arxiv:2610.10549",
+    "title": "Synthesis Through Simulation: Generating Coherent Enterprise Data via Scalable Agent-System Interaction",
+    "url": "https://arxiv.org/abs/2610.10549",
+    "first_published": "2026-10",
+    "type": "arxiv_preprint",
+    "verified_at": "2026-12-07",
+    "evidence": "在已有的有状态服务上运行代理，让工具事务产生跨表合成数据。十个环境各采集 100 条轨迹，登记约束的校验通过率为 1，边际分布相似度平均 0.88。",
+    "limitations": "约束通过只说明实现和登记规则范围内的一致性。论坛案例的跨表相似度为 0.318，边际分布指标无法覆盖这类关系。",
+    "read_first": "第 3–5.6 节、表 2 和表 5。",
+    "appearances": [
+      "digests/agent-environments/2026/2026-12-07.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "arxiv": "2610.10549",
+    "doi": "10.48550/arxiv.2610.10549",
+    "fulltext_url": "https://arxiv.org/html/2610.10549v2",
+    "verified_version": "v2",
+    "version_date": "2026-10-17",
+    "authors": "Yipeng Li; Ashutosh Hathidara; Jane Lo; Harshavardhan Abichandani; Gunraj Singh; Atin Ghosh"
+  },
+  {
+    "id": "arxiv:2612.05657",
+    "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
+    "url": "https://arxiv.org/abs/2612.05657",
+    "first_published": "2026-12-04",
+    "type": "arxiv_preprint",
+    "verified_at": "2026-12-07",
+    "evidence": "在 Terminal-Bench 4.0 的 63 道 CPU 任务上各执行一次。固定 Claude Fable 5 后，Claude Code 和 Pi 的平均模型费用分别为 26.26 和 12.24 美元。",
+    "limitations": "成功率差异未达到统计显著。该实验对真实 10 个百分点差异的检出能力约为一半，无法据此判定等效。仿真评测可以借鉴其将模型、执行框架和计费范围分别固定的设计。",
+    "read_first": "第 2–4 节、图 5–6、附录 B 表 7。",
+    "appearances": [
+      "digests/agent-environments/2026/2026-12-07.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "arxiv": "2612.05657",
+    "doi": "10.48550/arxiv.2612.05657",
+    "fulltext_url": "https://arxiv.org/html/2612.05657v1",
+    "verified_version": "v1",
+    "version_date": "2026-12-03",
+    "authors": "Melissa Z. Pan; Shuo Yang; Negar Arabzadeh; Wei-Lin Chiang; Ion Stoica; Matei Zaharia"
+  },
+  {
+    "id": "arxiv:2612.04803",
+    "title": "Cancellation Is Not Reclamation: Cleanup Ownership and Resource Accounting in Software-Agent Evaluation",
+    "url": "https://arxiv.org/abs/2612.04803",
+    "first_published": "2026-12-04",
+    "type": "arxiv_preprint",
+    "verified_at": "2026-12-07",
+    "evidence": "在受控 OpenSandbox Docker 后端观察取消请求与资源回收。正常销毁和已知 ID 对照的 12/12 次在首次检查时资源已不存在，未获得 ID 时取消的 6/6 次在 30 秒后仍有资源。",
+    "limitations": "测量限于指定 SDK、后端和观察窗口。可把取消确认及底层资源状态作为可执行仿真的两项独立验收。",
+    "read_first": "Cancellation Probe、图 1 和表 1。",
+    "appearances": [
+      "digests/agent-environments/2026/2026-12-07.md"
+    ],
+    "provenance": "ai-assisted-literature-notes",
+    "arxiv": "2612.04803",
+    "doi": "10.48550/arxiv.2612.04803",
+    "fulltext_url": "https://arxiv.org/html/2612.04803v1",
+    "verified_version": "v1",
+    "version_date": "2026-12-03",
+    "authors": "You Liu; Quanchao Lu"
   }
 ]

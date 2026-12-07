@@ -6,6 +6,8 @@
 
 过往记录按资料日期回溯，于 **2026-10-10** 仓库上线时补入。 这些日期表示原有资料的整理日期，不表示当天已在 GitHub 发布。下列数字按结构化目录中的当期去重条目统计，不等于首次新增；未收录结构化条目的旧日报只计期数。缺少日期不补造活动。
 
+- **2026-12-07** — 新增 [4 篇论文](digests/agent-environments/2026/2026-12-07.md)，修订 [1 篇既有条目](digests/agent-environments/2026/2026-12-07.md#3-agents-are-systems-not-models-rethinking-agentic-evaluation)。关注企业仿真、执行费用和资源回收。
+
 - **2026-12-06** — 新增 [5 篇论文](digests/agent-environments/2026/2026-12-06.md)。从录屏构建基准，追踪工具回复的来源。
 
 - **2026-12-05** — 新增 [4 篇论文和 1 项基准](digests/agent-environments/2026/2026-12-05.md)。从仓库生成环境，并验证有状态服务副本。

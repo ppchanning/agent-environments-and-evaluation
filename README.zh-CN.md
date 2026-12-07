@@ -26,13 +26,13 @@
 ## Updates
 
 <!-- updates-daily:start -->
+- **2026-12-07** — 新增 [4 篇论文](digests/agent-environments/2026/2026-12-07.md)，修订 [1 篇既有条目](digests/agent-environments/2026/2026-12-07.md#3-agents-are-systems-not-models-rethinking-agentic-evaluation)。关注企业仿真、执行费用和资源回收。
 - **2026-12-06** — 新增 [5 篇论文](digests/agent-environments/2026/2026-12-06.md)。从录屏构建基准，追踪工具回复的来源。
 - **2026-12-05** — 新增 [4 篇论文和 1 项基准](digests/agent-environments/2026/2026-12-05.md)。从仓库生成环境，并验证有状态服务副本。
 - **2026-12-04** — 新增 [5 篇论文](digests/agent-environments/2026/2026-12-04.md)。用仿真搜索训练，并核验回执不明的工具操作。
 - **2026-12-03** — 新增 [5 篇论文](digests/agent-environments/2026/2026-12-03.md)。用可执行参考环境测量仿真输出的偏差。
 - **2026-12-02** — 新增 [4 篇论文和 1 项基准](digests/agent-environments/2026/2026-12-02.md)。看缓存回放和实况回读各能捕捉哪些工具行为。
 - **2026-12-01** — 新增 [4 篇论文](digests/agent-environments/2026/2026-12-01.md)并修订 [1 条 MultiVerse 记录](digests/agent-environments/2026/2026-12-01.md)。看点是服务仿真覆盖和工具静默失败。
-- **2026-11-30** — 新增 [4 项研究资料](digests/agent-environments/2026/2026-11-30.md)，修订 [1 条 ThinkingBox 记录](digests/agent-environments/2026/2026-11-30.md)。看点是出错恢复与可重复的终态检查。
 <!-- updates-daily:end -->
 
 首页保留最近 7 天；[查看完整记录](CHANGELOG.zh-CN.md)。 过往记录按资料日期回溯，于 **2026-10-10** 仓库上线时补入，非历史发布记录。
@@ -133,9 +133,9 @@ MCP / API 协议定义 Agent 与环境交互的接口，模拟器还需要实现
 ## Collection at a glance
 
 <!-- collection-stats:start -->
-截至 **2026-12-06**：**60 期晨读 · 251 项去重资料 · 4 条专题阅读路径**。
+截至 **2026-12-07**：**61 期晨读 · 255 项去重资料 · 4 条专题阅读路径**。
 
-晨读归档覆盖 2026-09-28 至 2026-12-06，日期范围内可能有缺期。新增与修订材料按日期归档，最新入口、主题索引和去重书目一起维护。
+晨读归档覆盖 2026-09-28 至 2026-12-07，日期范围内可能有缺期。新增与修订材料按日期归档，最新入口、主题索引和去重书目一起维护。
 <!-- collection-stats:end -->
 
 ## How to use this repository
