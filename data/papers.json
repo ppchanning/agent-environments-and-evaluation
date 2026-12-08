@@ -5258,5 +5258,110 @@
     "verified_version": "v1",
     "version_date": "2026-12-03",
     "authors": "You Liu; Quanchao Lu"
+  },
+  {
+    "id": "arxiv:2611.38108",
+    "title": "StateForge: Synthesizing Verifiable Long-Horizon Data for Tool-Using Agents via State-Change Supervision",
+    "authors": "Wenlong Fei; Gangtao Xin; Chengyu Shen; Jiawei Li; Yedi Hu; Jingren Zhang; Hao Jiang; Chong Chen; Yang Gao",
+    "arxiv": "2611.38108",
+    "url": "https://arxiv.org/abs/2611.38108",
+    "fulltext_url": "https://arxiv.org/html/2611.38108v1",
+    "first_published": "2026-11-27",
+    "verified_version": "v1",
+    "version_date": "2026-11-27",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-08",
+    "evidence": "从工具依赖图采样工作流，在具备必要对象的合成环境中实际执行，并以结构化快照差分定义验收。作者用 544 个环境、1,697 个任务合成演示；同一骨干及微调设定下，完整购物车准确率比未微调模型高 6.7 个百分点。",
+    "limitations": "完整状态可见是关键前提；终态差分无法捕捉已经撤销的副作用。语料对照未隔离差分验证、数据规模和任务复杂度。",
+    "read_first": "图 2、附录 B.1–B.2",
+    "appearances": [
+      "digests/agent-environments/2026/2026-12-08.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.02298",
+    "title": "WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents",
+    "authors": "Chenting Xu; Chuang Peng; Zilin Guo; Qiang Lin; Yichen Liu; Tiankuo Yao; Mingqian Li; Zheng Ma; Zehuan Wu; Lewei Lu; Dan Xu",
+    "arxiv": "2612.02298",
+    "url": "https://arxiv.org/abs/2612.02298",
+    "fulltext_url": "https://arxiv.org/html/2612.02298v2",
+    "first_published": "2026-12-01",
+    "verified_version": "v2",
+    "version_date": "2026-12-04",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-08",
+    "evidence": "先在 517 个站点构成的图上确定证据路径，再生成题面。作者在 100 道实时网页任务、七种模型的相同运行轨迹上报告，加入过程核验时平均成功率为 56.7%，仅检查产物与答案时为 80.3%。",
+    "limitations": "网页内容会漂移；轨迹缺证可能来自执行遗漏或记录不足。结果适合借鉴到过程验证设计，原评测运行在实时网页。",
+    "read_first": "§4.3、表 5",
+    "appearances": [
+      "digests/agent-environments/2026/2026-12-08.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.01122",
+    "title": "HandsOffBench: Can Agents Autonomously Complete Everyday Projects from Start to Finish?",
+    "authors": "Yuxin Chen; Zhengzhou Cai; Yi Zhang; Ziang Ye; Yaorui Shi; Mayongyi Jin; Yaqi Huo; Fan Wu; An Wang; Hansi Yang; Xi Su; Yueqing Sun; Xierui Song; Xiang Wang; An Zhang; Tat-Seng Chua",
+    "arxiv": "2612.01122",
+    "url": "https://arxiv.org/abs/2612.01122",
+    "fulltext_url": "https://arxiv.org/html/2612.01122v1",
+    "first_published": "2026-12-01",
+    "verified_version": "v1",
+    "version_date": "2026-12-01",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-08",
+    "evidence": "以多步日常项目比较可完成的子任务和整项交付，并以服务后端状态与产物判定结果。作者在 32 个项目共 388 个子任务上，最好配置通过 38.5% 的子任务；所测配置均未完整完成任何一个项目。",
+    "limitations": "人工与评分器的交叉核对仅报告一个项目。隔离执行子任务时需要检查哪些前置条件由评测注入。",
+    "read_first": "图 5a、附录 J",
+    "appearances": [
+      "digests/agent-environments/2026/2026-12-08.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.00963",
+    "title": "SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations",
+    "authors": "Wei Alexander Xin; Akshat Bhandari; Aaron Fan; Tanisha Rathod",
+    "arxiv": "2612.00963",
+    "url": "https://arxiv.org/abs/2612.00963",
+    "fulltext_url": "https://arxiv.org/pdf/2612.00963",
+    "first_published": "2026-12-01",
+    "verified_version": "v1",
+    "version_date": "2026-12-01",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-08",
+    "evidence": "在共享合成设备和维护工单上分别比较工具接入方式与执行组织。质量对照每臂 31 个场景各跑五次，直调、基础 MCP、优化传输分别通过 67、57、61 次。",
+    "limitations": "通过判定来自模型裁判。端到端时延同时包含编排与运行成本，无法据此估算单条 MCP 消息的开销或真实设施保真度。",
+    "read_first": "表 2–4",
+    "appearances": [
+      "digests/agent-environments/2026/2026-12-08.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.01783",
+    "title": "Beyond Equivalence: Task-Level Verification Unlocks Architectural Optimizations by LLM Agents",
+    "authors": "Felix Arnold; Ryan Amaudruz; Renzo Andri; Lukas Cavigelli",
+    "arxiv": "2612.01783",
+    "url": "https://arxiv.org/abs/2612.01783",
+    "fulltext_url": "https://arxiv.org/pdf/2612.01783",
+    "first_published": "2026-12-01",
+    "verified_version": "v1",
+    "version_date": "2026-12-01",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-08",
+    "evidence": "在硬件仿真中比较逐周期等价与工作负载级验收对优化空间的影响。六个固定负载上，作者报告相对于各自起始设计，面积与运行时间乘积的最大降幅分别为 62% 和 82%。",
+    "limitations": "独立测试台每个基准覆盖逾百万条激励，且筛出两项未入选的候选。有限输入上的测试只能支持其覆盖的行为。",
+    "read_first": "§4、§8",
+    "appearances": [
+      "digests/agent-environments/2026/2026-12-08.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
   }
 ]

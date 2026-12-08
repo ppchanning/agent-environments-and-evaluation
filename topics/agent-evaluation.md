@@ -272,3 +272,8 @@
 - [Who's Asking? A Role-Conditioned Benchmark for Operational Reasoning in Enterprise Agents](https://arxiv.org/abs/2612.03696v1) · [阅读笔记](../digests/agent-environments/2026/2026-12-07.md)
 - [HarnessTax: How Much Does the Harness Matter for Coding Agents?](https://arxiv.org/abs/2612.05657v1) · [阅读笔记](../digests/agent-environments/2026/2026-12-07.md)
 - [Cancellation Is Not Reclamation: Cleanup Ownership and Resource Accounting in Software-Agent Evaluation](https://arxiv.org/abs/2612.04803v1) · [阅读笔记](../digests/agent-environments/2026/2026-12-07.md)
+- [StateForge: Synthesizing Verifiable Long-Horizon Data for Tool-Using Agents via State-Change Supervision](https://arxiv.org/abs/2611.38108) · [阅读笔记](../digests/agent-environments/2026/2026-12-08.md)
+- [WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents](https://arxiv.org/abs/2612.02298) · [阅读笔记](../digests/agent-environments/2026/2026-12-08.md)
+- [HandsOffBench: Can Agents Autonomously Complete Everyday Projects from Start to Finish?](https://arxiv.org/abs/2612.01122) · [阅读笔记](../digests/agent-environments/2026/2026-12-08.md)
+- [SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations](https://arxiv.org/abs/2612.00963) · [阅读笔记](../digests/agent-environments/2026/2026-12-08.md)
+- [Beyond Equivalence: Task-Level Verification Unlocks Architectural Optimizations by LLM Agents](https://arxiv.org/abs/2612.01783) · [阅读笔记](../digests/agent-environments/2026/2026-12-08.md)
