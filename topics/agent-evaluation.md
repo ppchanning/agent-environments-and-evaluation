@@ -277,3 +277,8 @@
 - [HandsOffBench: Can Agents Autonomously Complete Everyday Projects from Start to Finish?](https://arxiv.org/abs/2612.01122) · [阅读笔记](../digests/agent-environments/2026/2026-12-08.md)
 - [SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations](https://arxiv.org/abs/2612.00963) · [阅读笔记](../digests/agent-environments/2026/2026-12-08.md)
 - [Beyond Equivalence: Task-Level Verification Unlocks Architectural Optimizations by LLM Agents](https://arxiv.org/abs/2612.01783) · [阅读笔记](../digests/agent-environments/2026/2026-12-08.md)
+- [GameRecon: Benchmarking and Advancing Interactive World Reconstruction through Recursive Self-Improvement](https://arxiv.org/abs/2612.08539) · [阅读笔记](../digests/agent-environments/2026/2026-12-09.md)
+- [Building a Contract-Guided Agent for Big Data at ByteDance: Evidence, Plans, and Verified Outcomes](https://arxiv.org/abs/2612.10222) · [阅读笔记](../digests/agent-environments/2026/2026-12-09.md)
+- [DoctorGym: Beyond Complete-Chart Shortcuts—Benchmarking Clinical Agents from Autonomous Diagnostic Inquiry to Verified Order Execution](https://arxiv.org/abs/2612.03266) · [阅读笔记](../digests/agent-environments/2026/2026-12-09.md)
+- [Trace Triage: Learning to Route Recovery for Failed Agent Executions](https://arxiv.org/abs/2612.09291) · [阅读笔记](../digests/agent-environments/2026/2026-12-09.md)
+- [Evaluating Enterprise Agents From the Traces They Leave](https://arxiv.org/abs/2612.05459) · [阅读笔记](../digests/agent-environments/2026/2026-12-09.md)

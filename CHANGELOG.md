@@ -6,6 +6,8 @@
 
 Earlier entries follow material dates, backfilled at the repository launch on **2026-10-10**. These dates describe existing material, rather than earlier GitHub publication. Counts refer to unique entries linked to each issue in the structured catalogs, not first-time additions. Older digests without catalog entries are counted as issues only. Missing dates have no invented activity.
 
+- **2026-12-09** — Added [5 papers](digests/agent-environments/2026/2026-12-09.md). Black-box reconstruction, live service checks, and trace scoring.
+
 - **2026-12-08** — Added [5 papers](digests/agent-environments/2026/2026-12-08.md). Checking final state, browsing traces, and task-level behavior.
 
 - **2026-12-07** — Added [4 papers](digests/agent-environments/2026/2026-12-07.md) and revised [1 existing entry](digests/agent-environments/2026/2026-12-07.md#3-agents-are-systems-not-models-rethinking-agentic-evaluation). Enterprise simulation, execution cost, and resource cleanup.

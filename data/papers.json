@@ -5363,5 +5363,110 @@
       "digests/agent-environments/2026/2026-12-08.md"
     ],
     "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.08539",
+    "title": "GameRecon: Benchmarking and Advancing Interactive World Reconstruction through Recursive Self-Improvement",
+    "authors": "Hongmin Zhan; Fanrui Zhang; Guoxin Wang; Yunwei Jiang; Sizhuo Zhou; Tianqi You; Jiawei Liu; Zheng-Jun Zha; Kaipeng Zhang",
+    "arxiv": "2612.08539",
+    "url": "https://arxiv.org/abs/2612.08539",
+    "fulltext_url": "https://arxiv.org/html/2612.08539v1",
+    "first_published": "2026-12-05",
+    "verified_version": "v1",
+    "version_date": "2026-12-05",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-09",
+    "evidence": "借助检查点、公开状态和截图探测 32 个固定参考游戏，再交付离线可运行的重建。8 个留出游戏上，作者报告内部逻辑均分从 66.89 到 84.51，外部呈现从 33.93 到 65.38。",
+    "limitations": "参考端可重置且提供素材。等时长消融用的是另 8 个验证游戏，不能与留出结果直接相减。人工盲评对行为或画面判据一致 183/200，对源码判据一致 96/100。",
+    "read_first": "§3.1–3.3、附录 B.2",
+    "appearances": [
+      "digests/agent-environments/2026/2026-12-09.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.10222",
+    "title": "Building a Contract-Guided Agent for Big Data at ByteDance: Evidence, Plans, and Verified Outcomes",
+    "authors": "Bin Liu; Yilei Wang; Yifeng Lu; Yingchao Li; Xiaoyu Li; Yuanpu Ding; Jun Guo",
+    "arxiv": "2612.10222",
+    "url": "https://arxiv.org/abs/2612.10222",
+    "fulltext_url": "https://arxiv.org/pdf/2612.10222",
+    "first_published": "2026-12-07",
+    "verified_version": "v1",
+    "version_date": "2026-12-07",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-09",
+    "evidence": "在真实数据服务接入中，用运行时契约约束诊断证据、计划审批及执行后状态。在同一批 200 个生产审计任务上，只看工具状态的配置有 17 次误报完成，完整结果验收配置有 4 次，两组调用中位数均为 3。",
+    "limitations": "结果依赖独立业务状态核查及所选生产任务。首次失败后补充上下文的重跑属于事后分析。",
+    "read_first": "§4.2.3–4.2.4、表2",
+    "appearances": [
+      "digests/agent-environments/2026/2026-12-09.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.03266",
+    "title": "DoctorGym: Beyond Complete-Chart Shortcuts—Benchmarking Clinical Agents from Autonomous Diagnostic Inquiry to Verified Order Execution",
+    "authors": "Ziqian Wang; Jinli Suo",
+    "arxiv": "2612.03266",
+    "url": "https://arxiv.org/abs/2612.03266",
+    "fulltext_url": "https://arxiv.org/pdf/2612.03266",
+    "first_published": "2026-12-02",
+    "verified_version": "v1",
+    "version_date": "2026-12-02",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-09",
+    "evidence": "在受控临床任务中区分证据读取、引用、提交与持久写入。配对的 16 个病例中，两个 27B 模型均修改 8 例医嘱，各自 8 次修改中，事先取回最新报告的只有 1 次和 4 次。",
+    "limitations": "事件时序支持流程审计，无法证明解读正确或临床可用。228 例的完整流程还增加了选择检查与操作要求。",
+    "read_first": "表3–4",
+    "appearances": [
+      "digests/agent-environments/2026/2026-12-09.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.09291",
+    "title": "Trace Triage: Learning to Route Recovery for Failed Agent Executions",
+    "authors": "Akash Bonagiri; Kavin Agarwal; Fahim Islam; Gerard Janno Anderias; Daivik Bhardwaj; Gezheng Kang; Yurun Shi; Devang Borkar; Setareh Rafatirad; Houman Homayoun",
+    "arxiv": "2612.09291",
+    "url": "https://arxiv.org/abs/2612.09291",
+    "fulltext_url": "https://arxiv.org/pdf/2612.09291",
+    "first_published": "2026-12-06",
+    "verified_version": "v1",
+    "version_date": "2026-12-06",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-09",
+    "evidence": "从 1,212 条失败轨迹学习恢复动作路由。在 122 条留出分类样本上，随机森林宏平均 F1 为 0.500，按领域选常见动作的基线为 0.292。另行回放时，恢复率从领域基线的 41.8% 到 43.6%。",
+    "limitations": "回放的局部修改已经事先验证，实验没有计入在线发现有效修改的成本。分类准确性与实际恢复率需分别解读。",
+    "read_first": "§5.2、表6",
+    "appearances": [
+      "digests/agent-environments/2026/2026-12-09.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
+  },
+  {
+    "id": "arxiv:2612.05459",
+    "title": "Evaluating Enterprise Agents From the Traces They Leave",
+    "authors": "Lorenzo Antonelli; Negar Arabzadeh; Mert Cemri; Andrea Ermellino; Emmanuele Lacavalla; Leonardo Martini; Andrea Rossi; Stella Rubini; Fabrizio Silvestri; Gabriele Tolomei; Fabian Triefenbach; Shuyi Yang",
+    "arxiv": "2612.05459",
+    "url": "https://arxiv.org/abs/2612.05459",
+    "fulltext_url": "https://arxiv.org/pdf/2612.05459",
+    "first_published": "2026-12-03",
+    "verified_version": "v1",
+    "version_date": "2026-12-03",
+    "type": "arXiv 预印本",
+    "verification": "original_abstract_and_targeted_fulltext",
+    "verified_at": "2026-12-09",
+    "evidence": "Syllo-Eval 按轨迹片段绑定评分规则，记录缺失证据及跳过原因。41 条扩展检索列表上两种配置的召回率为 88.7% 和 94.5%，对照为 49.4%，但对照仅跑完 25 条，其余按零计。",
+    "limitations": "只比较 25 条共同完成的列表时，差距缩至 5.9 和 11.1 个百分点，多重校正后未达显著。覆盖率值得单列。",
+    "read_first": "§4.1、表5及附录",
+    "appearances": [
+      "digests/agent-environments/2026/2026-12-09.md"
+    ],
+    "provenance": "ai-assisted-literature-notes"
   }
 ]

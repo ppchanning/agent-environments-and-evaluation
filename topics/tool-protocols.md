@@ -187,3 +187,6 @@
 - [Cancellation Is Not Reclamation: Cleanup Ownership and Resource Accounting in Software-Agent Evaluation](https://arxiv.org/abs/2612.04803v1) · [阅读笔记](../digests/agent-environments/2026/2026-12-07.md)
 - [StateForge: Synthesizing Verifiable Long-Horizon Data for Tool-Using Agents via State-Change Supervision](https://arxiv.org/abs/2611.38108) · [阅读笔记](../digests/agent-environments/2026/2026-12-08.md)
 - [SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations](https://arxiv.org/abs/2612.00963) · [阅读笔记](../digests/agent-environments/2026/2026-12-08.md)
+- [GameRecon: Benchmarking and Advancing Interactive World Reconstruction through Recursive Self-Improvement](https://arxiv.org/abs/2612.08539) · [阅读笔记](../digests/agent-environments/2026/2026-12-09.md)
+- [Building a Contract-Guided Agent for Big Data at ByteDance: Evidence, Plans, and Verified Outcomes](https://arxiv.org/abs/2612.10222) · [阅读笔记](../digests/agent-environments/2026/2026-12-09.md)
+- [DoctorGym: Beyond Complete-Chart Shortcuts—Benchmarking Clinical Agents from Autonomous Diagnostic Inquiry to Verified Order Execution](https://arxiv.org/abs/2612.03266) · [阅读笔记](../digests/agent-environments/2026/2026-12-09.md)

@@ -166,3 +166,5 @@
 - [StateForge: Synthesizing Verifiable Long-Horizon Data for Tool-Using Agents via State-Change Supervision](https://arxiv.org/abs/2611.38108) · [阅读笔记](../digests/agent-environments/2026/2026-12-08.md)
 - [WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents](https://arxiv.org/abs/2612.02298) · [阅读笔记](../digests/agent-environments/2026/2026-12-08.md)
 - [SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations](https://arxiv.org/abs/2612.00963) · [阅读笔记](../digests/agent-environments/2026/2026-12-08.md)
+- [GameRecon: Benchmarking and Advancing Interactive World Reconstruction through Recursive Self-Improvement](https://arxiv.org/abs/2612.08539) · [阅读笔记](../digests/agent-environments/2026/2026-12-09.md)
+- [DoctorGym: Beyond Complete-Chart Shortcuts—Benchmarking Clinical Agents from Autonomous Diagnostic Inquiry to Verified Order Execution](https://arxiv.org/abs/2612.03266) · [阅读笔记](../digests/agent-environments/2026/2026-12-09.md)
