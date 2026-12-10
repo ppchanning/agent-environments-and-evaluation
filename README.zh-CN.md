@@ -26,13 +26,13 @@
 ## Updates
 
 <!-- updates-daily:start -->
+- **2026-12-10** — 新增 [5 篇论文](digests/agent-environments/2026/2026-12-10.md)。从工具错误回传读到网页轨迹合成。
 - **2026-12-09** — 新增 [5 篇论文](digests/agent-environments/2026/2026-12-09.md)。从黑盒重建读到真实服务验收和轨迹评分。
 - **2026-12-08** — 新增 [5 篇论文](digests/agent-environments/2026/2026-12-08.md)。对照终态差分、浏览轨迹与任务级验证。
 - **2026-12-07** — 新增 [4 篇论文](digests/agent-environments/2026/2026-12-07.md)，修订 [1 篇既有条目](digests/agent-environments/2026/2026-12-07.md#3-agents-are-systems-not-models-rethinking-agentic-evaluation)。关注企业仿真、执行费用和资源回收。
 - **2026-12-06** — 新增 [5 篇论文](digests/agent-environments/2026/2026-12-06.md)。从录屏构建基准，追踪工具回复的来源。
 - **2026-12-05** — 新增 [4 篇论文和 1 项基准](digests/agent-environments/2026/2026-12-05.md)。从仓库生成环境，并验证有状态服务副本。
 - **2026-12-04** — 新增 [5 篇论文](digests/agent-environments/2026/2026-12-04.md)。用仿真搜索训练，并核验回执不明的工具操作。
-- **2026-12-03** — 新增 [5 篇论文](digests/agent-environments/2026/2026-12-03.md)。用可执行参考环境测量仿真输出的偏差。
 <!-- updates-daily:end -->
 
 首页保留最近 7 天；[查看完整记录](CHANGELOG.zh-CN.md)。 过往记录按资料日期回溯，于 **2026-10-10** 仓库上线时补入，非历史发布记录。
@@ -75,7 +75,7 @@ npx skills add ppchanning/agent-environments-and-evaluation --skill agent-simula
 | 仿真是否保持了真实系统的状态和行为？ | [状态与行为验证](topics/state-and-testing.md) | 状态转移、隐藏动态、行为一致性与验证方法 |
 | 如何模拟 Agent 使用的工具和服务？ | [工具接口与服务仿真](topics/tool-protocols.md) | MCP / API 接口、工具反馈与有状态服务行为的阅读路径 |
 | 如何评价仿真质量及其中的 Agent 执行？ | [仿真可信度与执行评测](topics/agent-evaluation.md) | 仿真保真度、轨迹检查、结果验证和迁移限制的比较思路 |
-| 最近有哪些值得关注的仿真研究？ | [最新晨读](digests/agent-environments/2026/2026-12-09.md) · [历史归档](digests/README.md) | 每期推荐、方法解读、证据限制和原始来源 |
+| 最近有哪些值得关注的仿真研究？ | [最新晨读](digests/agent-environments/2026/2026-12-10.md) · [历史归档](digests/README.md) | 每期推荐、方法解读、证据限制和原始来源 |
 | 如何整理自己的相关工作表？ | [完整书目](resources/papers.md) · [JSON 数据](data/README.md) | 去重标识、来源、版本与出现记录，便于筛选和继续阅读 |
 
 适合构建 Agent 训练与测试环境的研究者、软件及工具服务模拟器开发者、世界模型与合成环境研究者，以及需要验证仿真状态和行为的系统开发者。首页提供[英文](README.md)与简体中文两个版本；阅读笔记和配套指南目前主要使用中文，保留英文题名与原始出处。
@@ -133,9 +133,9 @@ MCP / API 协议定义 Agent 与环境交互的接口，模拟器还需要实现
 ## Collection at a glance
 
 <!-- collection-stats:start -->
-截至 **2026-12-09**：**63 期晨读 · 265 项去重资料 · 4 条专题阅读路径**。
+截至 **2026-12-10**：**64 期晨读 · 270 项去重资料 · 4 条专题阅读路径**。
 
-晨读归档覆盖 2026-09-28 至 2026-12-09，日期范围内可能有缺期。新增与修订材料按日期归档，最新入口、主题索引和去重书目一起维护。
+晨读归档覆盖 2026-9-28 至 2026-12-10，日期范围内可能有缺期。新增与修订材料按日期归档，最新入口、主题索引和去重书目一起维护。
 <!-- collection-stats:end -->
 
 ## How to use this repository

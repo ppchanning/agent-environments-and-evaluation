@@ -282,3 +282,8 @@
 - [DoctorGym: Beyond Complete-Chart Shortcuts—Benchmarking Clinical Agents from Autonomous Diagnostic Inquiry to Verified Order Execution](https://arxiv.org/abs/2612.03266) · [阅读笔记](../digests/agent-environments/2026/2026-12-09.md)
 - [Trace Triage: Learning to Route Recovery for Failed Agent Executions](https://arxiv.org/abs/2612.09291) · [阅读笔记](../digests/agent-environments/2026/2026-12-09.md)
 - [Evaluating Enterprise Agents From the Traces They Leave](https://arxiv.org/abs/2612.05459) · [阅读笔记](../digests/agent-environments/2026/2026-12-09.md)
+- [SpecBench: Evaluating Coding Agents on Specification-Driven Repository Generation](https://arxiv.org/abs/2612.13254v1) · [阅读笔记](../digests/agent-environments/2026/2026-12-10.md)
+- [When Failures Are Treated as Successes: A Contract-Guided Study of Agent Integrations](https://arxiv.org/abs/2612.10809v1) · [阅读笔记](../digests/agent-environments/2026/2026-12-10.md)
+- [IMPACT: Measuring Conditional Workflow Responses to Single-Span Model Substitution in Stateful LLM Agents](https://arxiv.org/abs/2612.11747v1) · [阅读笔记](../digests/agent-environments/2026/2026-12-10.md)
+- [WebLinker: State-Transition Graph Guided Trajectory Synthesis for Autonomous Web Agents](https://arxiv.org/abs/2612.13085v1) · [阅读笔记](../digests/agent-environments/2026/2026-12-10.md)
+- [AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization](https://arxiv.org/abs/2612.12533v1) · [阅读笔记](../digests/agent-environments/2026/2026-12-10.md)
