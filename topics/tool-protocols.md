@@ -192,3 +192,4 @@
 - [DoctorGym: Beyond Complete-Chart Shortcuts—Benchmarking Clinical Agents from Autonomous Diagnostic Inquiry to Verified Order Execution](https://arxiv.org/abs/2612.03266) · [阅读笔记](../digests/agent-environments/2026/2026-12-09.md)
 - [When Failures Are Treated as Successes: A Contract-Guided Study of Agent Integrations](https://arxiv.org/abs/2612.10809v1) · [阅读笔记](../digests/agent-environments/2026/2026-12-10.md)
 - [AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization](https://arxiv.org/abs/2612.12533v1) · [阅读笔记](../digests/agent-environments/2026/2026-12-10.md)
+- [Cooperation Bench: Tools Are Easy, People Are Hard](https://arxiv.org/abs/2612.15271v1) · [阅读笔记](../digests/agent-environments/2026/2026-12-11.md)

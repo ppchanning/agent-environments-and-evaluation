@@ -264,3 +264,8 @@
 - [IMPACT: Measuring Conditional Workflow Responses to Single-Span Model Substitution in Stateful LLM Agents](https://arxiv.org/abs/2612.11747v1) · [阅读笔记](../digests/agent-environments/2026/2026-12-10.md)
 - [WebLinker: State-Transition Graph Guided Trajectory Synthesis for Autonomous Web Agents](https://arxiv.org/abs/2612.13085v1) · [阅读笔记](../digests/agent-environments/2026/2026-12-10.md)
 - [AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization](https://arxiv.org/abs/2612.12533v1) · [阅读笔记](../digests/agent-environments/2026/2026-12-10.md)
+- [Diffo: Differential Auditing of Formalizations of Code](https://arxiv.org/abs/2612.15219v1) · [阅读笔记](../digests/agent-environments/2026/2026-12-11.md)
+- [CATCH: Counterfactual Assessment of Trajectory Context Handling for Long-Horizon Agents](https://arxiv.org/abs/2612.15367v1) · [阅读笔记](../digests/agent-environments/2026/2026-12-11.md)
+- [CoffeeBench: Benchmarking Long-Horizon LLM Agents in Heterogeneous Multi-Agent Economies](https://arxiv.org/abs/2606.16613v2) · [阅读笔记](../digests/agent-environments/2026/2026-12-11.md)
+- [Cooperation Bench: Tools Are Easy, People Are Hard](https://arxiv.org/abs/2612.15271v1) · [阅读笔记](../digests/agent-environments/2026/2026-12-11.md)
+- [HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses](https://arxiv.org/abs/2612.15249v1) · [阅读笔记](../digests/agent-environments/2026/2026-12-11.md)
